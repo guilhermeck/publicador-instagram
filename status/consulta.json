@@ -1,36 +1,12 @@
 {
-  "id": "alfa-sobra-152804",
+  "id": "dez-m-153223",
   "chamadas": [
     {
-      "nome": "conta",
-      "caminho": "act_2492793277580773",
+      "nome": "m",
+      "caminho": "17841439724629419/media",
       "params": {
-        "fields": "funding_source_details{display_string},amount_spent,spend_cap"
-      }
-    },
-    {
-      "nome": "ativas",
-      "caminho": "act_2492793277580773/campaigns",
-      "params": {
-        "fields": "name,effective_status,daily_budget,lifetime_budget,stop_time",
-        "effective_status": "[\"ACTIVE\"]",
-        "limit": "30"
-      }
-    },
-    {
-      "nome": "hoje",
-      "caminho": "act_2492793277580773/insights",
-      "params": {
-        "date_preset": "today",
-        "fields": "spend"
-      }
-    },
-    {
-      "nome": "nov",
-      "caminho": "act_2492793277580773/insights",
-      "params": {
-        "time_range": "{\"since\":\"2026-11-01\",\"until\":\"2026-11-30\"}",
-        "fields": "spend,actions"
+        "fields": "id,permalink,caption",
+        "limit": "10"
       }
     }
   ]
