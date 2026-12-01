@@ -1,9 +1,9 @@
 {
-  "id": "dez-alfa-ativar",
-  "acao": "ativar",
-  "ids": [
-    "120251219518450207",
-    "120251219521620207",
-    "120251219530660207"
-  ]
+  "id": "dez-alfa-288",
+  "acao": "atualizar",
+  "objeto": "120251219521620207",
+  "campos": {
+    "lifetime_budget": 28500
+  },
+  "conferir": "lifetime_budget,end_time,effective_status"
 }
