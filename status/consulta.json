@@ -1,55 +1,12 @@
 {
-  "id": "sab2-144922",
+  "id": "leste-m-083909",
   "chamadas": [
     {
-      "nome": "Fecha Mês",
-      "caminho": "120251135085800207",
+      "nome": "m",
+      "caminho": "17841415663336481/media",
       "params": {
-        "fields": "effective_status,insights.date_preset(maximum){spend,actions,cost_per_action_type}"
-      }
-    },
-    {
-      "nome": "Carrossel 1",
-      "caminho": "120251135242630207",
-      "params": {
-        "fields": "effective_status,insights.date_preset(maximum){spend,actions,cost_per_action_type}"
-      }
-    },
-    {
-      "nome": "Carrossel 2",
-      "caminho": "120251135248470207",
-      "params": {
-        "fields": "effective_status,insights.date_preset(maximum){spend,actions,cost_per_action_type}"
-      }
-    },
-    {
-      "nome": "T-Cross",
-      "caminho": "120251124634350207",
-      "params": {
-        "fields": "effective_status,insights.date_preset(maximum){spend,actions,cost_per_action_type}"
-      }
-    },
-    {
-      "nome": "Jetta",
-      "caminho": "120251074034160207",
-      "params": {
-        "fields": "effective_status,insights.date_preset(maximum){spend,actions,cost_per_action_type}"
-      }
-    },
-    {
-      "nome": "semana",
-      "caminho": "act_2492793277580773/insights",
-      "params": {
-        "time_range": "{\"since\":\"2026-11-25\",\"until\":\"2026-11-28\"}",
-        "time_increment": "1",
-        "fields": "spend,actions"
-      }
-    },
-    {
-      "nome": "saldo",
-      "caminho": "act_2492793277580773",
-      "params": {
-        "fields": "funding_source_details{display_string}"
+        "fields": "id,timestamp,permalink,media_type",
+        "limit": "4"
       }
     }
   ]
