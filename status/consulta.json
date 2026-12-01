@@ -1,12 +1,37 @@
 {
-  "id": "leste-m-083909",
+  "id": "barbosa-res2-084314",
   "chamadas": [
     {
-      "nome": "m",
-      "caminho": "17841415663336481/media",
+      "nome": "sets",
+      "caminho": "act_24604313859170722/insights",
       "params": {
-        "fields": "id,timestamp,permalink,media_type",
-        "limit": "4"
+        "level": "adset",
+        "date_preset": "maximum",
+        "fields": "campaign_name,adset_name,spend,reach,impressions,frequency,cpm,ctr,actions,cost_per_action_type",
+        "limit": "20"
+      }
+    },
+    {
+      "nome": "dia",
+      "caminho": "act_24604313859170722/insights",
+      "params": {
+        "time_range": "{\"since\":\"2026-11-25\",\"until\":\"2026-12-01\"}",
+        "time_increment": "1",
+        "fields": "spend,reach,actions"
+      }
+    },
+    {
+      "nome": "ig",
+      "caminho": "17841474935700646",
+      "params": {
+        "fields": "followers_count,media_count"
+      }
+    },
+    {
+      "nome": "saldo",
+      "caminho": "act_24604313859170722",
+      "params": {
+        "fields": "funding_source_details{display_string},amount_spent,spend_cap"
       }
     }
   ]
