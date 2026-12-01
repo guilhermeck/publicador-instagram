@@ -1,37 +1,36 @@
 {
-  "id": "barbosa-res2-084314",
+  "id": "alfa-sobra-152804",
   "chamadas": [
     {
-      "nome": "sets",
-      "caminho": "act_24604313859170722/insights",
-      "params": {
-        "level": "adset",
-        "date_preset": "maximum",
-        "fields": "campaign_name,adset_name,spend,reach,impressions,frequency,cpm,ctr,actions,cost_per_action_type",
-        "limit": "20"
-      }
-    },
-    {
-      "nome": "dia",
-      "caminho": "act_24604313859170722/insights",
-      "params": {
-        "time_range": "{\"since\":\"2026-11-25\",\"until\":\"2026-12-01\"}",
-        "time_increment": "1",
-        "fields": "spend,reach,actions"
-      }
-    },
-    {
-      "nome": "ig",
-      "caminho": "17841474935700646",
-      "params": {
-        "fields": "followers_count,media_count"
-      }
-    },
-    {
-      "nome": "saldo",
-      "caminho": "act_24604313859170722",
+      "nome": "conta",
+      "caminho": "act_2492793277580773",
       "params": {
         "fields": "funding_source_details{display_string},amount_spent,spend_cap"
+      }
+    },
+    {
+      "nome": "ativas",
+      "caminho": "act_2492793277580773/campaigns",
+      "params": {
+        "fields": "name,effective_status,daily_budget,lifetime_budget,stop_time",
+        "effective_status": "[\"ACTIVE\"]",
+        "limit": "30"
+      }
+    },
+    {
+      "nome": "hoje",
+      "caminho": "act_2492793277580773/insights",
+      "params": {
+        "date_preset": "today",
+        "fields": "spend"
+      }
+    },
+    {
+      "nome": "nov",
+      "caminho": "act_2492793277580773/insights",
+      "params": {
+        "time_range": "{\"since\":\"2026-11-01\",\"until\":\"2026-11-30\"}",
+        "fields": "spend,actions"
       }
     }
   ]
