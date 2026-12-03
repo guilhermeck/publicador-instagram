@@ -1,12 +1,19 @@
 {
-  "id": "dez-m-153223",
+  "id": "dez2-175114",
   "chamadas": [
     {
       "nome": "m",
       "caminho": "17841439724629419/media",
       "params": {
         "fields": "id,permalink,caption",
-        "limit": "10"
+        "limit": "8"
+      }
+    },
+    {
+      "nome": "conta",
+      "caminho": "act_2492793277580773",
+      "params": {
+        "fields": "funding_source_details{display_string},amount_spent,spend_cap"
       }
     }
   ]
