@@ -1,9 +1,115 @@
 {
-  "id": "dez-alfa-288",
-  "acao": "atualizar",
-  "objeto": "120251219521620207",
-  "campos": {
-    "lifetime_budget": 28500
+  "id": "feirao-tb",
+  "acao": "criar",
+  "conta": "act_2492793277580773",
+  "campanha": {
+    "name": "Não compre em feirão - WhatsApp - até dom 06/12 18h (R$400)",
+    "objective": "OUTCOME_ENGAGEMENT",
+    "special_ad_categories": [],
+    "buying_type": "AUCTION"
   },
-  "conferir": "lifetime_budget,end_time,effective_status"
+  "conjunto": {
+    "start_time": "2026-12-03T18:00:00-0300",
+    "end_time": "2026-12-06T18:00:00-0300",
+    "billing_event": "IMPRESSIONS",
+    "optimization_goal": "CONVERSATIONS",
+    "destination_type": "WHATSAPP",
+    "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+    "promoted_object": {
+      "page_id": "114024880297153",
+      "whatsapp_phone_number": "554288056270"
+    },
+    "name": "Telêmaco Borba (foco) - WhatsApp - compradores",
+    "lifetime_budget": 25000,
+    "targeting": {
+      "geo_locations": {
+        "cities": [
+          {
+            "key": "272231",
+            "radius": 20,
+            "distance_unit": "kilometer"
+          }
+        ],
+        "location_types": [
+          "home",
+          "recent"
+        ]
+      },
+      "age_min": 22,
+      "age_max": 65,
+      "flexible_spec": [
+        {
+          "interests": [
+            {
+              "id": "6003284404179",
+              "name": "Concessionária"
+            },
+            {
+              "id": "6003257869482",
+              "name": "Carro usado"
+            },
+            {
+              "id": "6003176678152",
+              "name": "Automóveis"
+            },
+            {
+              "id": "6003304473660",
+              "name": "SUVs"
+            },
+            {
+              "id": "6003397270041",
+              "name": "Sedã"
+            },
+            {
+              "id": "6003289328010",
+              "name": "carro para família"
+            },
+            {
+              "id": "6003025566093",
+              "name": "Picape"
+            },
+            {
+              "id": "6003093132817",
+              "name": "Chevrolet"
+            },
+            {
+              "id": "6003144341584",
+              "name": "Volkswagen"
+            },
+            {
+              "id": "6003342603828",
+              "name": "FIAT"
+            },
+            {
+              "id": "6003527471195",
+              "name": "Hatch"
+            },
+            {
+              "id": "6003196950924",
+              "name": "Honda"
+            }
+          ]
+        }
+      ],
+      "targeting_automation": {
+        "advantage_audience": 1
+      }
+    }
+  },
+  "criativo": {
+    "name": "Não compre em feirão - TB",
+    "object_id": "114024880297153",
+    "instagram_user_id": "17841439724629419",
+    "source_instagram_media_id": "18116937530173224",
+    "call_to_action": {
+      "type": "WHATSAPP_MESSAGE",
+      "value": {
+        "app_destination": "WHATSAPP",
+        "link": "https://api.whatsapp.com/send"
+      }
+    }
+  },
+  "anuncio": {
+    "name": "Não compre em feirão - TB"
+  }
 }
