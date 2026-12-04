@@ -1,12 +1,23 @@
 {
-  "id": "carrossel-dez-ativar",
-  "acao": "ativar",
-  "ids": [
-    "120251265497320207",
-    "120251265498960207",
-    "120251265503000207",
-    "120251265511120207",
-    "120251265511210207",
-    "120251265515500207"
-  ]
+  "id": "feirao-max-9315-tb",
+  "acao": "completar",
+  "conta": "act_2492793277580773",
+  "campanha_id": "120251254195500207",
+  "conjunto_id": "120251254195630207",
+  "criativo": {
+    "name": "Carrossel Seu próximo carro - TB",
+    "object_id": "114024880297153",
+    "instagram_user_id": "17841439724629419",
+    "source_instagram_media_id": "17920237965509315",
+    "call_to_action": {
+      "type": "WHATSAPP_MESSAGE",
+      "value": {
+        "app_destination": "WHATSAPP",
+        "link": "https://api.whatsapp.com/send"
+      }
+    }
+  },
+  "anuncio": {
+    "name": "Carrossel Seu próximo carro - TB"
+  }
 }
