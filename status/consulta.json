@@ -1,19 +1,63 @@
 {
-  "id": "dez2-175114",
+  "id": "feirao-diag-093150",
   "chamadas": [
     {
-      "nome": "m",
-      "caminho": "17841439724629419/media",
+      "nome": "camp",
+      "caminho": "120251254195500207",
       "params": {
-        "fields": "id,permalink,caption",
-        "limit": "8"
+        "fields": "effective_status,issues_info"
       }
     },
     {
-      "nome": "conta",
-      "caminho": "act_2492793277580773",
+      "nome": "ins",
+      "caminho": "120251254195500207/insights",
       "params": {
-        "fields": "funding_source_details{display_string},amount_spent,spend_cap"
+        "level": "adset",
+        "date_preset": "maximum",
+        "fields": "adset_name,spend,reach,impressions,actions,cost_per_action_type"
+      }
+    },
+    {
+      "nome": "hr",
+      "caminho": "120251219518450207/insights",
+      "params": {
+        "date_preset": "maximum",
+        "fields": "spend,actions"
+      }
+    },
+    {
+      "nome": "s_TB",
+      "caminho": "120251254195630207",
+      "params": {
+        "fields": "effective_status,issues_info,learning_stage_info,budget_remaining"
+      }
+    },
+    {
+      "nome": "s_REG",
+      "caminho": "120251254197570207",
+      "params": {
+        "fields": "effective_status,issues_info,learning_stage_info,budget_remaining"
+      }
+    },
+    {
+      "nome": "a_120251254196470207",
+      "caminho": "120251254196470207",
+      "params": {
+        "fields": "name,effective_status,ad_review_feedback,issues_info"
+      }
+    },
+    {
+      "nome": "a_120251254197910207",
+      "caminho": "120251254197910207",
+      "params": {
+        "fields": "name,effective_status,ad_review_feedback,issues_info"
+      }
+    },
+    {
+      "nome": "pg",
+      "caminho": "114024880297153",
+      "params": {
+        "fields": "whatsapp_number,has_whatsapp_business_number"
       }
     }
   ]
