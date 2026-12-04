@@ -1,23 +1,12 @@
 {
-  "id": "feirao-max-6221-reg",
-  "acao": "completar",
-  "conta": "act_2492793277580773",
-  "campanha_id": "120251254195500207",
-  "conjunto_id": "120251254197570207",
-  "criativo": {
-    "name": "Carrossel Voyage - Região",
-    "object_id": "114024880297153",
-    "instagram_user_id": "17841439724629419",
-    "source_instagram_media_id": "18125592416076221",
-    "call_to_action": {
-      "type": "WHATSAPP_MESSAGE",
-      "value": {
-        "app_destination": "WHATSAPP",
-        "link": "https://api.whatsapp.com/send"
-      }
-    }
-  },
-  "anuncio": {
-    "name": "Carrossel Voyage - Região"
-  }
+  "id": "feirao-max-ativar",
+  "acao": "ativar",
+  "ids": [
+    "120251264781820207",
+    "120251264789110207",
+    "120251269113530207",
+    "120251269115420207",
+    "120251269117690207",
+    "120251269120880207"
+  ]
 }
