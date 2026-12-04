@@ -1,19 +1,45 @@
 {
-  "id": "car-dez-095302",
+  "id": "feirao-diag2-144302",
   "chamadas": [
     {
-      "nome": "m",
-      "caminho": "17841439724629419/media",
+      "nome": "ads",
+      "caminho": "120251254195500207/ads",
       "params": {
-        "fields": "id,permalink,media_type,caption",
-        "limit": "15"
+        "fields": "name,status,effective_status,ad_review_feedback,issues_info"
       }
     },
     {
-      "nome": "conta",
-      "caminho": "act_2492793277580773",
+      "nome": "sets",
+      "caminho": "120251254195500207/adsets",
       "params": {
-        "fields": "funding_source_details{display_string},amount_spent,spend_cap"
+        "fields": "name,effective_status,budget_remaining,issues_info"
+      }
+    },
+    {
+      "nome": "hoje",
+      "caminho": "120251254195500207/insights",
+      "params": {
+        "level": "ad",
+        "date_preset": "today",
+        "fields": "ad_name,spend,reach,actions"
+      }
+    },
+    {
+      "nome": "tot",
+      "caminho": "120251254195500207/insights",
+      "params": {
+        "level": "ad",
+        "date_preset": "maximum",
+        "fields": "ad_name,spend,reach,actions"
+      }
+    },
+    {
+      "nome": "hora",
+      "caminho": "120251254195500207/insights",
+      "params": {
+        "date_preset": "today",
+        "breakdowns": "hourly_stats_aggregated_by_advertiser_time_zone",
+        "fields": "spend,actions"
       }
     }
   ]
