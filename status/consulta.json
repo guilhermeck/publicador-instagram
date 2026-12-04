@@ -1,18 +1,25 @@
 {
-  "id": "feirao-tg2-094004",
+  "id": "feirao-conf-094250",
   "chamadas": [
     {
-      "nome": "TB",
-      "caminho": "120251254195630207",
+      "nome": "c",
+      "caminho": "120251254195500207",
       "params": {
-        "fields": "targeting"
+        "fields": "name,effective_status"
       }
     },
     {
-      "nome": "REG",
-      "caminho": "120251254197570207",
+      "nome": "s",
+      "caminho": "120251254195500207/adsets",
       "params": {
-        "fields": "targeting"
+        "fields": "name,effective_status,lifetime_budget,budget_remaining,end_time,optimization_goal,destination_type,promoted_object,targeting{age_min,age_max,flexible_spec,geo_locations,targeting_automation}"
+      }
+    },
+    {
+      "nome": "a",
+      "caminho": "120251254195500207/ads",
+      "params": {
+        "fields": "name,effective_status"
       }
     }
   ]
