@@ -1,25 +1,11 @@
 {
-  "id": "feirao-conf-094250",
+  "id": "hrv-st-094341",
   "chamadas": [
     {
-      "nome": "c",
-      "caminho": "120251254195500207",
-      "params": {
-        "fields": "name,effective_status"
-      }
-    },
-    {
-      "nome": "s",
-      "caminho": "120251254195500207/adsets",
-      "params": {
-        "fields": "name,effective_status,lifetime_budget,budget_remaining,end_time,optimization_goal,destination_type,promoted_object,targeting{age_min,age_max,flexible_spec,geo_locations,targeting_automation}"
-      }
-    },
-    {
       "nome": "a",
-      "caminho": "120251254195500207/ads",
+      "caminho": "120251264789110207",
       "params": {
-        "fields": "name,effective_status"
+        "fields": "status,effective_status"
       }
     }
   ]
