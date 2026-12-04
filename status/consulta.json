@@ -1,18 +1,77 @@
 {
-  "id": "feirao-cap-145125",
+  "id": "alfa-18h-181048",
   "chamadas": [
     {
-      "nome": "c",
-      "caminho": "act_2492793277580773",
+      "nome": "Feirão_h",
+      "caminho": "120251254195500207/insights",
       "params": {
-        "fields": "funding_source_details{display_string},amount_spent,spend_cap"
+        "date_preset": "today",
+        "fields": "spend,actions"
       }
     },
     {
-      "nome": "s",
-      "caminho": "120251254195500207/adsets",
+      "nome": "HR-V_h",
+      "caminho": "120251219518450207/insights",
       "params": {
-        "fields": "name,lifetime_budget,budget_remaining,end_time"
+        "date_preset": "today",
+        "fields": "spend,actions"
+      }
+    },
+    {
+      "nome": "Carrossel Dez 1_h",
+      "caminho": "120251265497320207/insights",
+      "params": {
+        "date_preset": "today",
+        "fields": "spend,actions"
+      }
+    },
+    {
+      "nome": "Carrossel Dez 2_h",
+      "caminho": "120251265511120207/insights",
+      "params": {
+        "date_preset": "today",
+        "fields": "spend,actions"
+      }
+    },
+    {
+      "nome": "Feirão_t",
+      "caminho": "120251254195500207/insights",
+      "params": {
+        "date_preset": "maximum",
+        "fields": "spend,actions"
+      }
+    },
+    {
+      "nome": "HR-V_t",
+      "caminho": "120251219518450207/insights",
+      "params": {
+        "date_preset": "maximum",
+        "fields": "spend,actions"
+      }
+    },
+    {
+      "nome": "Carrossel Dez 1_t",
+      "caminho": "120251265497320207/insights",
+      "params": {
+        "date_preset": "maximum",
+        "fields": "spend,actions"
+      }
+    },
+    {
+      "nome": "Carrossel Dez 2_t",
+      "caminho": "120251265511120207/insights",
+      "params": {
+        "date_preset": "maximum",
+        "fields": "spend,actions"
+      }
+    },
+    {
+      "nome": "ads",
+      "caminho": "120251254195500207/insights",
+      "params": {
+        "level": "ad",
+        "date_preset": "today",
+        "fields": "ad_name,spend,actions"
       }
     }
   ]
