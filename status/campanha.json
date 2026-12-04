@@ -1,23 +1,8 @@
 {
-  "id": "feirao-hrv-reg",
-  "acao": "completar",
-  "conta": "act_2492793277580773",
-  "campanha_id": "120251254195500207",
-  "conjunto_id": "120251254197570207",
-  "criativo": {
-    "name": "HR-V 2016 - Região",
-    "object_id": "114024880297153",
-    "instagram_user_id": "17841439724629419",
-    "source_instagram_media_id": "17995477017112870",
-    "call_to_action": {
-      "type": "WHATSAPP_MESSAGE",
-      "value": {
-        "app_destination": "WHATSAPP",
-        "link": "https://api.whatsapp.com/send"
-      }
-    }
-  },
-  "anuncio": {
-    "name": "HR-V 2016 - Região"
-  }
+  "id": "feirao-hrv-ativar",
+  "acao": "ativar",
+  "ids": [
+    "120251264781820207",
+    "120251264789110207"
+  ]
 }
