@@ -1,11 +1,11 @@
 {
-  "id": "feirao-max-6221-tb",
+  "id": "feirao-max-6221-reg",
   "acao": "completar",
   "conta": "act_2492793277580773",
   "campanha_id": "120251254195500207",
-  "conjunto_id": "120251254195630207",
+  "conjunto_id": "120251254197570207",
   "criativo": {
-    "name": "Carrossel Voyage - TB",
+    "name": "Carrossel Voyage - Região",
     "object_id": "114024880297153",
     "instagram_user_id": "17841439724629419",
     "source_instagram_media_id": "18125592416076221",
@@ -18,6 +18,6 @@
     }
   },
   "anuncio": {
-    "name": "Carrossel Voyage - TB"
+    "name": "Carrossel Voyage - Região"
   }
 }
