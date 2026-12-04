@@ -1,45 +1,18 @@
 {
-  "id": "feirao-diag2-144302",
+  "id": "feirao-cap-145125",
   "chamadas": [
     {
-      "nome": "ads",
-      "caminho": "120251254195500207/ads",
+      "nome": "c",
+      "caminho": "act_2492793277580773",
       "params": {
-        "fields": "name,status,effective_status,ad_review_feedback,issues_info"
+        "fields": "funding_source_details{display_string},amount_spent,spend_cap"
       }
     },
     {
-      "nome": "sets",
+      "nome": "s",
       "caminho": "120251254195500207/adsets",
       "params": {
-        "fields": "name,effective_status,budget_remaining,issues_info"
-      }
-    },
-    {
-      "nome": "hoje",
-      "caminho": "120251254195500207/insights",
-      "params": {
-        "level": "ad",
-        "date_preset": "today",
-        "fields": "ad_name,spend,reach,actions"
-      }
-    },
-    {
-      "nome": "tot",
-      "caminho": "120251254195500207/insights",
-      "params": {
-        "level": "ad",
-        "date_preset": "maximum",
-        "fields": "ad_name,spend,reach,actions"
-      }
-    },
-    {
-      "nome": "hora",
-      "caminho": "120251254195500207/insights",
-      "params": {
-        "date_preset": "today",
-        "breakdowns": "hourly_stats_aggregated_by_advertiser_time_zone",
-        "fields": "spend,actions"
+        "fields": "name,lifetime_budget,budget_remaining,end_time"
       }
     }
   ]
