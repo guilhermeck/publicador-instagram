@@ -1,11 +1,19 @@
 {
-  "id": "hrv-st-094341",
+  "id": "car-dez-095302",
   "chamadas": [
     {
-      "nome": "a",
-      "caminho": "120251264789110207",
+      "nome": "m",
+      "caminho": "17841439724629419/media",
       "params": {
-        "fields": "status,effective_status"
+        "fields": "id,permalink,media_type,caption",
+        "limit": "15"
+      }
+    },
+    {
+      "nome": "conta",
+      "caminho": "act_2492793277580773",
+      "params": {
+        "fields": "funding_source_details{display_string},amount_spent,spend_cap"
       }
     }
   ]
