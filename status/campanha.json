@@ -1,15 +1,15 @@
 {
-  "id": "carrossel-dez-1",
+  "id": "carrossel-dez-2",
   "acao": "criar",
   "conta": "act_2492793277580773",
   "campanha": {
-    "name": "Carrossel Dez 1 - WhatsApp - até 20/12 (R$150)",
+    "name": "Carrossel Dez 2 - WhatsApp - até 20/12 (R$150)",
     "objective": "OUTCOME_ENGAGEMENT",
     "special_ad_categories": [],
     "buying_type": "AUCTION"
   },
   "conjunto": {
-    "name": "Carrossel Dez 1 - WhatsApp - 18 cidades - compradores",
+    "name": "Carrossel Dez 2 - WhatsApp - 18 cidades - compradores",
     "lifetime_budget": 15000,
     "start_time": "2026-12-04T10:10:00-0300",
     "end_time": "2026-12-20T20:00:00-0300",
@@ -182,10 +182,10 @@
     }
   },
   "criativo": {
-    "name": "Carrossel Dez 1 - WhatsApp",
+    "name": "Carrossel Dez 2 - WhatsApp",
     "object_id": "114024880297153",
     "instagram_user_id": "17841439724629419",
-    "source_instagram_media_id": "17920237965509315",
+    "source_instagram_media_id": "18125592416076221",
     "call_to_action": {
       "type": "WHATSAPP_MESSAGE",
       "value": {
@@ -195,6 +195,6 @@
     }
   },
   "anuncio": {
-    "name": "Carrossel Dez 1 - WhatsApp"
+    "name": "Carrossel Dez 2 - WhatsApp"
   }
 }
