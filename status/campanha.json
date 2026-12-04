@@ -1,8 +1,29 @@
 {
-  "id": "feirao-tira-hrv-0207",
+  "id": "feirao-abre-tb",
   "acao": "atualizar",
-  "objeto": "120251264789110207",
+  "objeto": "120251254195630207",
   "campos": {
-    "status": "PAUSED"
+    "targeting": {
+      "age_max": 65,
+      "age_min": 20,
+      "geo_locations": {
+        "cities": [
+          {
+            "distance_unit": "kilometer",
+            "key": "272231",
+            "radius": 20
+          }
+        ],
+        "location_types": [
+          "frequently_in",
+          "home",
+          "recent"
+        ]
+      },
+      "targeting_automation": {
+        "advantage_audience": 1
+      },
+      "user_age_unknown": false
+    }
   }
 }
