@@ -1,86 +1,22 @@
 {
-  "id": "sab-11h",
+  "id": "car-dia-1233",
   "chamadas": [
     {
-      "nome": "Feirão_today",
-      "caminho": "120251254195500207/insights",
-      "params": {
-        "date_preset": "today",
-        "fields": "spend,actions"
-      }
-    },
-    {
-      "nome": "Feirão_maximum",
-      "caminho": "120251254195500207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend,actions"
-      }
-    },
-    {
-      "nome": "HR-V_today",
-      "caminho": "120251219518450207/insights",
-      "params": {
-        "date_preset": "today",
-        "fields": "spend,actions"
-      }
-    },
-    {
-      "nome": "HR-V_maximum",
-      "caminho": "120251219518450207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend,actions"
-      }
-    },
-    {
-      "nome": "Car1_today",
-      "caminho": "120251265497320207/insights",
-      "params": {
-        "date_preset": "today",
-        "fields": "spend,actions"
-      }
-    },
-    {
-      "nome": "Car1_maximum",
+      "nome": "Car1",
       "caminho": "120251265497320207/insights",
       "params": {
         "date_preset": "maximum",
+        "time_increment": 1,
         "fields": "spend,actions"
       }
     },
     {
-      "nome": "Car2_today",
-      "caminho": "120251265511120207/insights",
-      "params": {
-        "date_preset": "today",
-        "fields": "spend,actions"
-      }
-    },
-    {
-      "nome": "Car2_maximum",
+      "nome": "Car2",
       "caminho": "120251265511120207/insights",
       "params": {
         "date_preset": "maximum",
+        "time_increment": 1,
         "fields": "spend,actions"
-      }
-    },
-    {
-      "nome": "ads_today",
-      "caminho": "120251254195500207/insights",
-      "params": {
-        "level": "ad",
-        "date_preset": "today",
-        "fields": "adset_name,ad_name,spend,actions"
-      }
-    },
-    {
-      "nome": "ads_maximum",
-      "caminho": "120251254195500207/insights",
-      "params": {
-        "level": "ad",
-        "date_preset": "maximum",
-        "fields": "adset_name,ad_name,spend,actions"
       }
     }
   ]
