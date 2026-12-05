@@ -1,22 +1,42 @@
 {
-  "id": "car-dia-1233",
+  "id": "hrv-pre-1700",
   "chamadas": [
     {
-      "nome": "Car1",
-      "caminho": "120251265497320207/insights",
+      "nome": "hrv_ads",
+      "caminho": "120251219518450207/ads",
       "params": {
-        "date_preset": "maximum",
-        "time_increment": 1,
-        "fields": "spend,actions"
+        "fields": "id,name,effective_status,adset_id"
       }
     },
     {
-      "nome": "Car2",
-      "caminho": "120251265511120207/insights",
+      "nome": "hrv_sets",
+      "caminho": "120251219518450207/adsets",
+      "params": {
+        "fields": "id,name,lifetime_budget,effective_status,end_time"
+      }
+    },
+    {
+      "nome": "feirao_ads",
+      "caminho": "120251254195500207/ads",
+      "params": {
+        "fields": "id,name,effective_status,adset_id"
+      }
+    },
+    {
+      "nome": "hrv_tot",
+      "caminho": "120251219518450207/insights",
       "params": {
         "date_preset": "maximum",
-        "time_increment": 1,
-        "fields": "spend,actions"
+        "fields": "spend,reach,impressions,actions"
+      }
+    },
+    {
+      "nome": "hrv_ads_feirao",
+      "caminho": "120251254195500207/insights",
+      "params": {
+        "level": "ad",
+        "date_preset": "maximum",
+        "fields": "ad_id,ad_name,spend,actions"
       }
     }
   ]
