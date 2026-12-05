@@ -1,19 +1,11 @@
 {
-  "id": "sab-10h",
+  "id": "sab-11h",
   "chamadas": [
     {
       "nome": "Feirão_today",
       "caminho": "120251254195500207/insights",
       "params": {
         "date_preset": "today",
-        "fields": "spend,actions"
-      }
-    },
-    {
-      "nome": "Feirão_yesterday",
-      "caminho": "120251254195500207/insights",
-      "params": {
-        "date_preset": "yesterday",
         "fields": "spend,actions"
       }
     },
@@ -26,25 +18,10 @@
       }
     },
     {
-      "nome": "Feirão_info",
-      "caminho": "120251254195500207",
-      "params": {
-        "fields": "effective_status,lifetime_budget,stop_time"
-      }
-    },
-    {
       "nome": "HR-V_today",
       "caminho": "120251219518450207/insights",
       "params": {
         "date_preset": "today",
-        "fields": "spend,actions"
-      }
-    },
-    {
-      "nome": "HR-V_yesterday",
-      "caminho": "120251219518450207/insights",
-      "params": {
-        "date_preset": "yesterday",
         "fields": "spend,actions"
       }
     },
@@ -57,25 +34,10 @@
       }
     },
     {
-      "nome": "HR-V_info",
-      "caminho": "120251219518450207",
-      "params": {
-        "fields": "effective_status,lifetime_budget,stop_time"
-      }
-    },
-    {
       "nome": "Car1_today",
       "caminho": "120251265497320207/insights",
       "params": {
         "date_preset": "today",
-        "fields": "spend,actions"
-      }
-    },
-    {
-      "nome": "Car1_yesterday",
-      "caminho": "120251265497320207/insights",
-      "params": {
-        "date_preset": "yesterday",
         "fields": "spend,actions"
       }
     },
@@ -88,25 +50,10 @@
       }
     },
     {
-      "nome": "Car1_info",
-      "caminho": "120251265497320207",
-      "params": {
-        "fields": "effective_status,lifetime_budget,stop_time"
-      }
-    },
-    {
       "nome": "Car2_today",
       "caminho": "120251265511120207/insights",
       "params": {
         "date_preset": "today",
-        "fields": "spend,actions"
-      }
-    },
-    {
-      "nome": "Car2_yesterday",
-      "caminho": "120251265511120207/insights",
-      "params": {
-        "date_preset": "yesterday",
         "fields": "spend,actions"
       }
     },
@@ -116,22 +63,6 @@
       "params": {
         "date_preset": "maximum",
         "fields": "spend,actions"
-      }
-    },
-    {
-      "nome": "Car2_info",
-      "caminho": "120251265511120207",
-      "params": {
-        "fields": "effective_status,lifetime_budget,stop_time"
-      }
-    },
-    {
-      "nome": "ads_yesterday",
-      "caminho": "120251254195500207/insights",
-      "params": {
-        "level": "ad",
-        "date_preset": "yesterday",
-        "fields": "adset_name,ad_name,spend,actions"
       }
     },
     {
