@@ -1,132 +1,19 @@
 {
-  "id": "elantra-pre",
+  "id": "elantra-res",
   "chamadas": [
     {
-      "nome": "midia",
-      "caminho": "17841439724629419/media",
+      "nome": "t",
+      "caminho": "120251285032580207/insights",
       "params": {
-        "fields": "id,permalink,shortcode,media_type,timestamp,caption",
-        "limit": 15
+        "date_preset": "maximum",
+        "fields": "spend,reach,impressions,actions"
       }
     },
     {
-      "nome": "i_Hyundai",
-      "caminho": "search",
+      "nome": "ad",
+      "caminho": "120251285035960207",
       "params": {
-        "type": "adinterest",
-        "q": "Hyundai",
-        "limit": 5,
-        "locale": "pt_BR"
-      }
-    },
-    {
-      "nome": "i_Hyundai Elantra",
-      "caminho": "search",
-      "params": {
-        "type": "adinterest",
-        "q": "Hyundai Elantra",
-        "limit": 5,
-        "locale": "pt_BR"
-      }
-    },
-    {
-      "nome": "i_Hyundai Azera",
-      "caminho": "search",
-      "params": {
-        "type": "adinterest",
-        "q": "Hyundai Azera",
-        "limit": 5,
-        "locale": "pt_BR"
-      }
-    },
-    {
-      "nome": "i_Honda Civic",
-      "caminho": "search",
-      "params": {
-        "type": "adinterest",
-        "q": "Honda Civic",
-        "limit": 5,
-        "locale": "pt_BR"
-      }
-    },
-    {
-      "nome": "i_Toyota Corolla",
-      "caminho": "search",
-      "params": {
-        "type": "adinterest",
-        "q": "Toyota Corolla",
-        "limit": 5,
-        "locale": "pt_BR"
-      }
-    },
-    {
-      "nome": "i_Toyota",
-      "caminho": "search",
-      "params": {
-        "type": "adinterest",
-        "q": "Toyota",
-        "limit": 5,
-        "locale": "pt_BR"
-      }
-    },
-    {
-      "nome": "i_Sedan",
-      "caminho": "search",
-      "params": {
-        "type": "adinterest",
-        "q": "Sedan",
-        "limit": 5,
-        "locale": "pt_BR"
-      }
-    },
-    {
-      "nome": "i_Nissan Sentra",
-      "caminho": "search",
-      "params": {
-        "type": "adinterest",
-        "q": "Nissan Sentra",
-        "limit": 5,
-        "locale": "pt_BR"
-      }
-    },
-    {
-      "nome": "i_Volkswagen Jetta",
-      "caminho": "search",
-      "params": {
-        "type": "adinterest",
-        "q": "Volkswagen Jetta",
-        "limit": 5,
-        "locale": "pt_BR"
-      }
-    },
-    {
-      "nome": "i_Chevrolet Cruze",
-      "caminho": "search",
-      "params": {
-        "type": "adinterest",
-        "q": "Chevrolet Cruze",
-        "limit": 5,
-        "locale": "pt_BR"
-      }
-    },
-    {
-      "nome": "i_Volkswagen Virtus",
-      "caminho": "search",
-      "params": {
-        "type": "adinterest",
-        "q": "Volkswagen Virtus",
-        "limit": 5,
-        "locale": "pt_BR"
-      }
-    },
-    {
-      "nome": "i_Compra de carro",
-      "caminho": "search",
-      "params": {
-        "type": "adinterest",
-        "q": "Compra de carro",
-        "limit": 5,
-        "locale": "pt_BR"
+        "fields": "effective_status"
       }
     }
   ]
