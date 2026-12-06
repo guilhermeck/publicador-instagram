@@ -1,5 +1,5 @@
 {
-  "id": "elantra-criar",
+  "id": "elantra-criar2",
   "acao": "criar",
   "conta": "act_2492793277580773",
   "campanha": {
@@ -130,10 +130,6 @@
               "name": "Sedã"
             },
             {
-              "id": "6003158718475",
-              "name": "Sedan"
-            },
-            {
               "id": "6003430182370",
               "name": "Hyundai Elantra"
             },
@@ -166,16 +162,16 @@
               "name": "Volkswagen Jetta"
             },
             {
-              "id": "6003315660791",
-              "name": "Chevrolet Cruze"
-            },
-            {
               "id": "6003284404179",
               "name": "Concessionária"
             },
             {
               "id": "6003257869482",
               "name": "Carro usado"
+            },
+            {
+              "id": "6003093132817",
+              "name": "Chevrolet"
             }
           ]
         }
@@ -200,5 +196,6 @@
   },
   "anuncio": {
     "name": "Elantra 2016 - WhatsApp"
-  }
+  },
+  "campanha_id": "120251285032580207"
 }
