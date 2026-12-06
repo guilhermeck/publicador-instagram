@@ -1,122 +1,39 @@
 {
-  "id": "tcross-pre",
+  "id": "tcross-conf",
   "chamadas": [
     {
-      "nome": "midia",
-      "caminho": "17841439724629419/media",
+      "nome": "camp",
+      "caminho": "120251293936350207",
       "params": {
-        "fields": "id,permalink,media_type,timestamp,caption",
-        "limit": 60
+        "fields": "name,status,effective_status"
       }
     },
     {
-      "nome": "i_Volkswagen T-Cross",
-      "caminho": "search",
+      "nome": "conj",
+      "caminho": "120251293936390207",
       "params": {
-        "type": "adinterest",
-        "q": "Volkswagen T-Cross",
-        "limit": 4,
-        "locale": "pt_BR"
+        "fields": "name,status,effective_status"
       }
     },
     {
-      "nome": "i_Volkswagen Nivus",
-      "caminho": "search",
+      "nome": "ad",
+      "caminho": "120251293936770207",
       "params": {
-        "type": "adinterest",
-        "q": "Volkswagen Nivus",
-        "limit": 4,
-        "locale": "pt_BR"
+        "fields": "name,status,effective_status"
       }
     },
     {
-      "nome": "i_Jeep Renegade",
-      "caminho": "search",
+      "nome": "conjx",
+      "caminho": "120251293936390207",
       "params": {
-        "type": "adinterest",
-        "q": "Jeep Renegade",
-        "limit": 4,
-        "locale": "pt_BR"
+        "fields": "lifetime_budget,end_time,targeting"
       }
     },
     {
-      "nome": "i_Jeep Compass",
-      "caminho": "search",
+      "nome": "adp",
+      "caminho": "120251293936770207",
       "params": {
-        "type": "adinterest",
-        "q": "Jeep Compass",
-        "limit": 4,
-        "locale": "pt_BR"
-      }
-    },
-    {
-      "nome": "i_Hyundai Creta",
-      "caminho": "search",
-      "params": {
-        "type": "adinterest",
-        "q": "Hyundai Creta",
-        "limit": 4,
-        "locale": "pt_BR"
-      }
-    },
-    {
-      "nome": "i_Honda HR-V",
-      "caminho": "search",
-      "params": {
-        "type": "adinterest",
-        "q": "Honda HR-V",
-        "limit": 4,
-        "locale": "pt_BR"
-      }
-    },
-    {
-      "nome": "i_Nissan Kicks",
-      "caminho": "search",
-      "params": {
-        "type": "adinterest",
-        "q": "Nissan Kicks",
-        "limit": 4,
-        "locale": "pt_BR"
-      }
-    },
-    {
-      "nome": "i_Chevrolet Tracker",
-      "caminho": "search",
-      "params": {
-        "type": "adinterest",
-        "q": "Chevrolet Tracker",
-        "limit": 4,
-        "locale": "pt_BR"
-      }
-    },
-    {
-      "nome": "i_Crossover",
-      "caminho": "search",
-      "params": {
-        "type": "adinterest",
-        "q": "Crossover",
-        "limit": 4,
-        "locale": "pt_BR"
-      }
-    },
-    {
-      "nome": "i_Veículo utilitário esportivo",
-      "caminho": "search",
-      "params": {
-        "type": "adinterest",
-        "q": "Veículo utilitário esportivo",
-        "limit": 4,
-        "locale": "pt_BR"
-      }
-    },
-    {
-      "nome": "i_Jeep",
-      "caminho": "search",
-      "params": {
-        "type": "adinterest",
-        "q": "Jeep",
-        "limit": 4,
-        "locale": "pt_BR"
+        "fields": "preview_shareable_link"
       }
     }
   ]
