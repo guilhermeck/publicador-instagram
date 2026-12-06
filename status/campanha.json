@@ -1,9 +1,8 @@
 {
-  "id": "elantra-ativar",
-  "acao": "ativar",
-  "ids": [
-    "120251285032580207",
-    "120251285035440207",
-    "120251285035960207"
-  ]
+  "id": "elantra-pausa",
+  "acao": "atualizar",
+  "objeto": "120251285032580207",
+  "campos": {
+    "status": "PAUSED"
+  }
 }
