@@ -1,11 +1,27 @@
 {
-  "id": "tcross-ads-0812",
+  "id": "alfa-0812-saldo",
   "chamadas": [
     {
-      "nome": "ads",
-      "caminho": "120251293936390207/ads",
+      "nome": "c",
+      "caminho": "act_2492793277580773",
       "params": {
-        "fields": "name,status,effective_status"
+        "fields": "amount_spent,spend_cap,funding_source_details{display_string}"
+      }
+    },
+    {
+      "nome": "tc",
+      "caminho": "120251293936350207/insights",
+      "params": {
+        "date_preset": "maximum",
+        "fields": "spend"
+      }
+    },
+    {
+      "nome": "v",
+      "caminho": "120251265511120207/insights",
+      "params": {
+        "date_preset": "maximum",
+        "fields": "spend"
       }
     }
   ]
