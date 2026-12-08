@@ -1,23 +1,7 @@
 {
-  "id": "tcross-add-voyage",
-  "acao": "completar",
-  "conta": "act_2492793277580773",
-  "campanha_id": "120251293936350207",
-  "conjunto_id": "120251293936390207",
-  "criativo": {
-    "name": "Carrossel Voyage - no T-Cross",
-    "object_id": "114024880297153",
-    "instagram_user_id": "17841439724629419",
-    "source_instagram_media_id": "18125592416076221",
-    "call_to_action": {
-      "type": "WHATSAPP_MESSAGE",
-      "value": {
-        "app_destination": "WHATSAPP",
-        "link": "https://api.whatsapp.com/send"
-      }
-    }
-  },
-  "anuncio": {
-    "name": "Carrossel Voyage - WhatsApp (no conjunto T-Cross)"
-  }
+  "id": "tcross-voyage-ativar",
+  "acao": "ativar",
+  "ids": [
+    "120251324474840207"
+  ]
 }
