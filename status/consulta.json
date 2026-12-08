@@ -1,27 +1,12 @@
 {
-  "id": "alfa-0812-saldo",
+  "id": "alfa-midias-0812",
   "chamadas": [
     {
-      "nome": "c",
-      "caminho": "act_2492793277580773",
+      "nome": "m",
+      "caminho": "17841439724629419/media",
       "params": {
-        "fields": "amount_spent,spend_cap,funding_source_details{display_string}"
-      }
-    },
-    {
-      "nome": "tc",
-      "caminho": "120251293936350207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend"
-      }
-    },
-    {
-      "nome": "v",
-      "caminho": "120251265511120207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend"
+        "fields": "id,permalink,media_type,timestamp,caption",
+        "limit": 30
       }
     }
   ]
