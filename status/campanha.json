@@ -1,8 +1,9 @@
 {
-  "id": "tcross-nome",
+  "id": "tcross-ajuste-500",
   "acao": "atualizar",
-  "objeto": "120251293936350207",
+  "objeto": "120251293936390207",
   "campos": {
-    "name": "T-Cross 2023 - WhatsApp - até 15/12 (R$523,16)"
-  }
+    "lifetime_budget": 43640
+  },
+  "conferir": "name,effective_status,lifetime_budget,end_time"
 }
