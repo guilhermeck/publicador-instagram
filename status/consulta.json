@@ -1,212 +1,42 @@
 {
-  "id": "alfa-0712",
+  "id": "alfa-0712b",
   "chamadas": [
-    {
-      "nome": "Feirao_info",
-      "caminho": "120251254195500207",
-      "params": {
-        "fields": "name,effective_status,stop_time"
-      }
-    },
-    {
-      "nome": "Feirao_maximum",
-      "caminho": "120251254195500207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend,reach,actions"
-      }
-    },
-    {
-      "nome": "Feirao_today",
-      "caminho": "120251254195500207/insights",
-      "params": {
-        "date_preset": "today",
-        "fields": "spend,reach,actions"
-      }
-    },
-    {
-      "nome": "Feirao_yesterday",
-      "caminho": "120251254195500207/insights",
-      "params": {
-        "date_preset": "yesterday",
-        "fields": "spend,reach,actions"
-      }
-    },
-    {
-      "nome": "HRV_info",
-      "caminho": "120251219518450207",
-      "params": {
-        "fields": "name,effective_status,stop_time"
-      }
-    },
-    {
-      "nome": "HRV_maximum",
-      "caminho": "120251219518450207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend,reach,actions"
-      }
-    },
-    {
-      "nome": "HRV_today",
-      "caminho": "120251219518450207/insights",
-      "params": {
-        "date_preset": "today",
-        "fields": "spend,reach,actions"
-      }
-    },
-    {
-      "nome": "HRV_yesterday",
-      "caminho": "120251219518450207/insights",
-      "params": {
-        "date_preset": "yesterday",
-        "fields": "spend,reach,actions"
-      }
-    },
-    {
-      "nome": "Car1_info",
-      "caminho": "120251265497320207",
-      "params": {
-        "fields": "name,effective_status,stop_time"
-      }
-    },
-    {
-      "nome": "Car1_maximum",
-      "caminho": "120251265497320207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend,reach,actions"
-      }
-    },
-    {
-      "nome": "Car1_today",
-      "caminho": "120251265497320207/insights",
-      "params": {
-        "date_preset": "today",
-        "fields": "spend,reach,actions"
-      }
-    },
-    {
-      "nome": "Car1_yesterday",
-      "caminho": "120251265497320207/insights",
-      "params": {
-        "date_preset": "yesterday",
-        "fields": "spend,reach,actions"
-      }
-    },
-    {
-      "nome": "Car2_info",
-      "caminho": "120251265511120207",
-      "params": {
-        "fields": "name,effective_status,stop_time"
-      }
-    },
-    {
-      "nome": "Car2_maximum",
-      "caminho": "120251265511120207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend,reach,actions"
-      }
-    },
-    {
-      "nome": "Car2_today",
-      "caminho": "120251265511120207/insights",
-      "params": {
-        "date_preset": "today",
-        "fields": "spend,reach,actions"
-      }
-    },
-    {
-      "nome": "Car2_yesterday",
-      "caminho": "120251265511120207/insights",
-      "params": {
-        "date_preset": "yesterday",
-        "fields": "spend,reach,actions"
-      }
-    },
-    {
-      "nome": "Elantra_info",
-      "caminho": "120251285032580207",
-      "params": {
-        "fields": "name,effective_status,stop_time"
-      }
-    },
-    {
-      "nome": "Elantra_maximum",
-      "caminho": "120251285032580207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend,reach,actions"
-      }
-    },
-    {
-      "nome": "Elantra_today",
-      "caminho": "120251285032580207/insights",
-      "params": {
-        "date_preset": "today",
-        "fields": "spend,reach,actions"
-      }
-    },
-    {
-      "nome": "Elantra_yesterday",
-      "caminho": "120251285032580207/insights",
-      "params": {
-        "date_preset": "yesterday",
-        "fields": "spend,reach,actions"
-      }
-    },
-    {
-      "nome": "TCross_info",
-      "caminho": "120251293936350207",
-      "params": {
-        "fields": "name,effective_status,stop_time"
-      }
-    },
-    {
-      "nome": "TCross_maximum",
-      "caminho": "120251293936350207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend,reach,actions"
-      }
-    },
-    {
-      "nome": "TCross_today",
-      "caminho": "120251293936350207/insights",
-      "params": {
-        "date_preset": "today",
-        "fields": "spend,reach,actions"
-      }
-    },
-    {
-      "nome": "TCross_yesterday",
-      "caminho": "120251293936350207/insights",
-      "params": {
-        "date_preset": "yesterday",
-        "fields": "spend,reach,actions"
-      }
-    },
-    {
-      "nome": "conta_dez",
-      "caminho": "act_2492793277580773/insights",
-      "params": {
-        "time_range": "{\"since\": \"2026-12-01\", \"until\": \"2026-12-07\"}",
-        "fields": "spend,reach,actions"
-      }
-    },
     {
       "nome": "conta",
       "caminho": "act_2492793277580773",
       "params": {
-        "fields": "balance,amount_spent,spend_cap"
+        "fields": "balance,funding_source_details,is_prepay_account,account_status,disable_reason"
       }
     },
     {
-      "nome": "tc_ad",
-      "caminho": "120251293936770207",
+      "nome": "car1_ads",
+      "caminho": "120251265497320207/ads",
       "params": {
-        "fields": "effective_status"
+        "fields": "name,effective_status,issues_info,ad_review_feedback"
+      }
+    },
+    {
+      "nome": "car1_sets",
+      "caminho": "120251265497320207/adsets",
+      "params": {
+        "fields": "name,effective_status,lifetime_budget,issues_info"
+      }
+    },
+    {
+      "nome": "car1_dia",
+      "caminho": "120251265497320207/insights",
+      "params": {
+        "date_preset": "maximum",
+        "time_increment": 1,
+        "fields": "spend,actions"
+      }
+    },
+    {
+      "nome": "tc_dia",
+      "caminho": "120251293936350207/insights",
+      "params": {
+        "date_preset": "maximum",
+        "fields": "spend,impressions,reach,actions"
       }
     }
   ]
