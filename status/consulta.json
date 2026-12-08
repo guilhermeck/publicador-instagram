@@ -1,47 +1,11 @@
 {
-  "id": "alfa-0812-diag",
+  "id": "feirao-midia",
   "chamadas": [
     {
-      "nome": "conta",
-      "caminho": "act_2492793277580773",
+      "nome": "ad",
+      "caminho": "120251254196470207",
       "params": {
-        "fields": "balance,funding_source_details{display_string},account_status,disable_reason,amount_spent,spend_cap"
-      }
-    },
-    {
-      "nome": "ads",
-      "caminho": "act_2492793277580773/ads",
-      "params": {
-        "fields": "name,effective_status,issues_info,campaign_id",
-        "effective_status": "[\"ACTIVE\", \"WITH_ISSUES\", \"DISAPPROVED\", \"PENDING_REVIEW\", \"IN_PROCESS\", \"PENDING_BILLING_INFO\", \"ADSET_PAUSED\"]",
-        "limit": 50
-      }
-    },
-    {
-      "nome": "hoje",
-      "caminho": "act_2492793277580773/insights",
-      "params": {
-        "level": "campaign",
-        "date_preset": "today",
-        "fields": "campaign_name,spend,impressions,actions"
-      }
-    },
-    {
-      "nome": "ontem",
-      "caminho": "act_2492793277580773/insights",
-      "params": {
-        "level": "campaign",
-        "date_preset": "yesterday",
-        "fields": "campaign_name,spend,impressions,actions"
-      }
-    },
-    {
-      "nome": "horas",
-      "caminho": "act_2492793277580773/insights",
-      "params": {
-        "date_preset": "today",
-        "fields": "spend,impressions",
-        "breakdowns": "hourly_stats_aggregated_by_advertiser_time_zone"
+        "fields": "creative{source_instagram_media_id,effective_instagram_media_id,name}"
       }
     }
   ]
