@@ -1,9 +1,9 @@
 {
-  "id": "tcross-mais135",
+  "id": "tcross-mais200",
   "acao": "atualizar",
   "objeto": "120251293936390207",
   "campos": {
-    "lifetime_budget": 32316
+    "lifetime_budget": 52316
   },
   "conferir": "name,effective_status,lifetime_budget,end_time"
 }
