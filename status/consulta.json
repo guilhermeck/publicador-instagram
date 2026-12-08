@@ -1,42 +1,47 @@
 {
-  "id": "alfa-0712b",
+  "id": "alfa-0812-diag",
   "chamadas": [
     {
       "nome": "conta",
       "caminho": "act_2492793277580773",
       "params": {
-        "fields": "balance,funding_source_details,is_prepay_account,account_status,disable_reason"
+        "fields": "balance,funding_source_details{display_string},account_status,disable_reason,amount_spent,spend_cap"
       }
     },
     {
-      "nome": "car1_ads",
-      "caminho": "120251265497320207/ads",
+      "nome": "ads",
+      "caminho": "act_2492793277580773/ads",
       "params": {
-        "fields": "name,effective_status,issues_info,ad_review_feedback"
+        "fields": "name,effective_status,issues_info,campaign_id",
+        "effective_status": "[\"ACTIVE\", \"WITH_ISSUES\", \"DISAPPROVED\", \"PENDING_REVIEW\", \"IN_PROCESS\", \"PENDING_BILLING_INFO\", \"ADSET_PAUSED\"]",
+        "limit": 50
       }
     },
     {
-      "nome": "car1_sets",
-      "caminho": "120251265497320207/adsets",
+      "nome": "hoje",
+      "caminho": "act_2492793277580773/insights",
       "params": {
-        "fields": "name,effective_status,lifetime_budget,issues_info"
+        "level": "campaign",
+        "date_preset": "today",
+        "fields": "campaign_name,spend,impressions,actions"
       }
     },
     {
-      "nome": "car1_dia",
-      "caminho": "120251265497320207/insights",
+      "nome": "ontem",
+      "caminho": "act_2492793277580773/insights",
       "params": {
-        "date_preset": "maximum",
-        "time_increment": 1,
-        "fields": "spend,actions"
+        "level": "campaign",
+        "date_preset": "yesterday",
+        "fields": "campaign_name,spend,impressions,actions"
       }
     },
     {
-      "nome": "tc_dia",
-      "caminho": "120251293936350207/insights",
+      "nome": "horas",
+      "caminho": "act_2492793277580773/insights",
       "params": {
-        "date_preset": "maximum",
-        "fields": "spend,impressions,reach,actions"
+        "date_preset": "today",
+        "fields": "spend,impressions",
+        "breakdowns": "hourly_stats_aggregated_by_advertiser_time_zone"
       }
     }
   ]
