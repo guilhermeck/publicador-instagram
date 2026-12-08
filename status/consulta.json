@@ -1,11 +1,11 @@
 {
-  "id": "feirao-midia",
+  "id": "tcross-ads-0812",
   "chamadas": [
     {
-      "nome": "ad",
-      "caminho": "120251254196470207",
+      "nome": "ads",
+      "caminho": "120251293936390207/ads",
       "params": {
-        "fields": "creative{source_instagram_media_id,effective_instagram_media_id,name}"
+        "fields": "name,status,effective_status"
       }
     }
   ]
