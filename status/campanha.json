@@ -1,7 +1,8 @@
 {
-  "id": "tcross-add-ativar",
-  "acao": "ativar",
-  "ids": [
-    "120251324386170207"
-  ]
+  "id": "tcross-tira-feirao",
+  "acao": "atualizar",
+  "objeto": "120251324386170207",
+  "campos": {
+    "status": "PAUSED"
+  }
 }
