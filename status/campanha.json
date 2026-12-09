@@ -1,5 +1,5 @@
 {
-  "id": "hb20-criar",
+  "id": "hb20-criar2",
   "acao": "criar",
   "conta": "act_2492793277580773",
   "campanha": {
@@ -126,10 +126,6 @@
         {
           "interests": [
             {
-              "id": "6007581263425",
-              "name": "Hyundai HB20"
-            },
-            {
               "id": "6003462704144",
               "name": "Hyundai (veículos)"
             },
@@ -140,10 +136,6 @@
             {
               "id": "6003527471195",
               "name": "Hatch (veículo)"
-            },
-            {
-              "id": "6009884380755",
-              "name": "Chevrolet Onix"
             },
             {
               "id": "6003480797165",
@@ -168,6 +160,10 @@
             {
               "id": "6003257869482",
               "name": "Carro usado"
+            },
+            {
+              "id": "6003093132817",
+              "name": "Chevrolet"
             }
           ]
         }
@@ -192,5 +188,6 @@
   },
   "anuncio": {
     "name": "HB20s 2016 - WhatsApp"
-  }
+  },
+  "campanha_id": "120251342545250207"
 }
