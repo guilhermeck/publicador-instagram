@@ -1,9 +1,8 @@
 {
-  "id": "cruze-data-24",
+  "id": "cruze-nome-24",
   "acao": "atualizar",
-  "objeto": "120251342258430207",
+  "objeto": "120251342258170207",
   "campos": {
-    "end_time": "2026-12-24T20:00:00-0300"
-  },
-  "conferir": "lifetime_budget,end_time,effective_status"
+    "name": "Cruze 2018 - WhatsApp - sedãs - até 24/12 (R$300)"
+  }
 }
