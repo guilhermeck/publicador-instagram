@@ -1,9 +1,8 @@
 {
-  "id": "tcross-mais160",
+  "id": "tcross-nome4",
   "acao": "atualizar",
-  "objeto": "120251293936390207",
+  "objeto": "120251293936350207",
   "campos": {
-    "lifetime_budget": 87640
-  },
-  "conferir": "effective_status,lifetime_budget,end_time"
+    "name": "T-Cross + Voyage - WhatsApp - até 15/12 (R$876,40)"
+  }
 }
