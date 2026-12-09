@@ -1,8 +1,9 @@
 {
-  "id": "nome-250207",
+  "id": "iguala-tcross",
   "acao": "atualizar",
-  "objeto": "120251342545250207",
+  "objeto": "120251293936390207",
   "campos": {
-    "name": "HB20s 2016 - WhatsApp - até 24/12 (R$410)"
-  }
+    "lifetime_budget": 30000
+  },
+  "conferir": "lifetime_budget,end_time,effective_status"
 }
