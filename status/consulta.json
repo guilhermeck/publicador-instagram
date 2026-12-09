@@ -1,26 +1,115 @@
 {
-  "id": "barbosa-0912",
+  "id": "cruze-pre",
   "chamadas": [
     {
-      "nome": "camp",
-      "caminho": "120257838114070011",
-      "params": {
-        "fields": "name,effective_status"
-      }
-    },
-    {
-      "nome": "ads",
-      "caminho": "120257838114070011/ads",
-      "params": {
-        "fields": "name,effective_status,adset{name,start_time,end_time,effective_status,lifetime_budget},creative{source_instagram_media_id,effective_instagram_media_id,call_to_action_type,object_story_spec,asset_feed_spec}"
-      }
-    },
-    {
       "nome": "m",
-      "caminho": "17841474935700646/media",
+      "caminho": "17841439724629419/media",
       "params": {
         "fields": "id,permalink,media_type,timestamp,caption",
-        "limit": 10
+        "limit": 12
+      }
+    },
+    {
+      "nome": "conta",
+      "caminho": "act_2492793277580773",
+      "params": {
+        "fields": "amount_spent,spend_cap,funding_source_details{display_string}"
+      }
+    },
+    {
+      "nome": "tc",
+      "caminho": "120251293936350207/insights",
+      "params": {
+        "date_preset": "maximum",
+        "fields": "spend,actions"
+      }
+    },
+    {
+      "nome": "v",
+      "caminho": "120251265511120207/insights",
+      "params": {
+        "date_preset": "maximum",
+        "fields": "spend,actions"
+      }
+    },
+    {
+      "nome": "i_Chevrolet Cruze",
+      "caminho": "search",
+      "params": {
+        "type": "adinterest",
+        "q": "Chevrolet Cruze",
+        "limit": 3,
+        "locale": "pt_BR"
+      }
+    },
+    {
+      "nome": "i_Carro de luxo",
+      "caminho": "search",
+      "params": {
+        "type": "adinterest",
+        "q": "Carro de luxo",
+        "limit": 3,
+        "locale": "pt_BR"
+      }
+    },
+    {
+      "nome": "i_Toyota Corolla",
+      "caminho": "search",
+      "params": {
+        "type": "adinterest",
+        "q": "Toyota Corolla",
+        "limit": 3,
+        "locale": "pt_BR"
+      }
+    },
+    {
+      "nome": "i_Honda Civic",
+      "caminho": "search",
+      "params": {
+        "type": "adinterest",
+        "q": "Honda Civic",
+        "limit": 3,
+        "locale": "pt_BR"
+      }
+    },
+    {
+      "nome": "i_Sedã",
+      "caminho": "search",
+      "params": {
+        "type": "adinterest",
+        "q": "Sedã",
+        "limit": 3,
+        "locale": "pt_BR"
+      }
+    },
+    {
+      "nome": "i_Chevrolet",
+      "caminho": "search",
+      "params": {
+        "type": "adinterest",
+        "q": "Chevrolet",
+        "limit": 3,
+        "locale": "pt_BR"
+      }
+    },
+    {
+      "nome": "i_Mercedes-Benz",
+      "caminho": "search",
+      "params": {
+        "type": "adinterest",
+        "q": "Mercedes-Benz",
+        "limit": 3,
+        "locale": "pt_BR"
+      }
+    },
+    {
+      "nome": "i_Audi",
+      "caminho": "search",
+      "params": {
+        "type": "adinterest",
+        "q": "Audi",
+        "limit": 3,
+        "locale": "pt_BR"
       }
     }
   ]
