@@ -1,9 +1,9 @@
 {
-  "id": "cruze-ativar",
-  "acao": "ativar",
-  "ids": [
-    "120251342258170207",
-    "120251342258430207",
-    "120251342259060207"
-  ]
+  "id": "cruze-data-24",
+  "acao": "atualizar",
+  "objeto": "120251342258430207",
+  "campos": {
+    "end_time": "2026-12-24T20:00:00-0300"
+  },
+  "conferir": "lifetime_budget,end_time,effective_status"
 }
