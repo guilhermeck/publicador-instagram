@@ -1,11 +1,43 @@
 {
-  "id": "car2-sets",
+  "id": "iguala-gasto",
   "chamadas": [
     {
-      "nome": "s",
-      "caminho": "120251265511120207/adsets",
+      "nome": "tcross",
+      "caminho": "120251293936350207/insights",
       "params": {
-        "fields": "id,name,lifetime_budget,end_time"
+        "date_preset": "maximum",
+        "fields": "spend"
+      }
+    },
+    {
+      "nome": "car2",
+      "caminho": "120251265511120207/insights",
+      "params": {
+        "date_preset": "maximum",
+        "fields": "spend"
+      }
+    },
+    {
+      "nome": "cruze",
+      "caminho": "120251342258170207/insights",
+      "params": {
+        "date_preset": "maximum",
+        "fields": "spend"
+      }
+    },
+    {
+      "nome": "hb20",
+      "caminho": "120251342545250207/insights",
+      "params": {
+        "date_preset": "maximum",
+        "fields": "spend"
+      }
+    },
+    {
+      "nome": "conta",
+      "caminho": "act_2492793277580773",
+      "params": {
+        "fields": "funding_source_details{display_string}"
       }
     }
   ]
