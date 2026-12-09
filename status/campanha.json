@@ -1,9 +1,9 @@
 {
-  "id": "hb20-ativar",
-  "acao": "ativar",
-  "ids": [
-    "120251342545250207",
-    "120251342550600207",
-    "120251342552550207"
-  ]
+  "id": "tcross-mais280",
+  "acao": "atualizar",
+  "objeto": "120251293936390207",
+  "campos": {
+    "lifetime_budget": 71640
+  },
+  "conferir": "name,effective_status,lifetime_budget,end_time"
 }
