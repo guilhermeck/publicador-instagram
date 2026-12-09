@@ -1,9 +1,9 @@
 {
-  "id": "divide-tcross",
+  "id": "divide-car2",
   "acao": "atualizar",
-  "objeto": "120251293936390207",
+  "objeto": "120251265511210207",
   "campos": {
-    "lifetime_budget": 54640
+    "lifetime_budget": 26000
   },
   "conferir": "name,lifetime_budget,end_time,effective_status"
 }
