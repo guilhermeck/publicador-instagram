@@ -1,8 +1,8 @@
 {
-  "id": "barbosa-pausa-antigo-s4",
-  "acao": "atualizar",
-  "objeto": "120257838135220011",
-  "campos": {
-    "status": "PAUSED"
-  }
+  "id": "barbosa-promo-ativar",
+  "acao": "ativar",
+  "ids": [
+    "120258012695280011",
+    "120258012703670011"
+  ]
 }
