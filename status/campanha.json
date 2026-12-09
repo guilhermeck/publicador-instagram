@@ -1,8 +1,22 @@
 {
-  "id": "barbosa-pausa-antigo-s3",
-  "acao": "atualizar",
-  "objeto": "120257838127750011",
-  "campos": {
-    "status": "PAUSED"
+  "id": "barbosa-promo-s4",
+  "acao": "completar",
+  "conta": "act_24604313859170722",
+  "campanha_id": "120257838114070011",
+  "conjunto_id": "120257838134100011",
+  "criativo": {
+    "name": "Reels 09/12 Promoção pneus - Fale conosco S4",
+    "object_id": "695345473656189",
+    "instagram_user_id": "17841474935700646",
+    "source_instagram_media_id": "18100065563670634",
+    "call_to_action": {
+      "type": "CONTACT_US",
+      "value": {
+        "link": "https://wa.me/5542988299836"
+      }
+    }
+  },
+  "anuncio": {
+    "name": "Semana 4 - WhatsApp - Promoção pneus"
   }
 }
