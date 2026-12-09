@@ -1,11 +1,26 @@
 {
-  "id": "car2-ads-0912",
+  "id": "gol-conf",
   "chamadas": [
     {
       "nome": "a",
       "caminho": "120251265511120207/ads",
       "params": {
-        "fields": "id,name,status"
+        "fields": "name,effective_status"
+      }
+    },
+    {
+      "nome": "s",
+      "caminho": "120251265511210207",
+      "params": {
+        "fields": "lifetime_budget,end_time"
+      }
+    },
+    {
+      "nome": "g",
+      "caminho": "120251265511120207/insights",
+      "params": {
+        "date_preset": "maximum",
+        "fields": "spend"
       }
     }
   ]
