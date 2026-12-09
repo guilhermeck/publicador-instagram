@@ -1,12 +1,26 @@
 {
-  "id": "alfa-midias-0812",
+  "id": "barbosa-0912",
   "chamadas": [
     {
+      "nome": "camp",
+      "caminho": "120257838114070011",
+      "params": {
+        "fields": "name,effective_status"
+      }
+    },
+    {
+      "nome": "ads",
+      "caminho": "120257838114070011/ads",
+      "params": {
+        "fields": "name,effective_status,adset{name,start_time,end_time,effective_status,lifetime_budget},creative{source_instagram_media_id,effective_instagram_media_id,call_to_action_type,object_story_spec,asset_feed_spec}"
+      }
+    },
+    {
       "nome": "m",
-      "caminho": "17841439724629419/media",
+      "caminho": "17841474935700646/media",
       "params": {
         "fields": "id,permalink,media_type,timestamp,caption",
-        "limit": 30
+        "limit": 10
       }
     }
   ]
