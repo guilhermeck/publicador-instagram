@@ -1,8 +1,9 @@
 {
-  "id": "tcross-nome3",
+  "id": "alfa-limite-200",
   "acao": "atualizar",
-  "objeto": "120251293936350207",
+  "objeto": "act_2492793277580773",
   "campos": {
-    "name": "T-Cross + Voyage - WhatsApp - até 15/12 (R$716,40)"
-  }
+    "spend_cap": "46463.91"
+  },
+  "conferir": "spend_cap,amount_spent"
 }
