@@ -1,113 +1,120 @@
 {
-  "id": "cruze-pre",
+  "id": "hb20-pre",
   "chamadas": [
     {
       "nome": "m",
       "caminho": "17841439724629419/media",
       "params": {
         "fields": "id,permalink,media_type,timestamp,caption",
-        "limit": 12
+        "limit": 4
       }
     },
     {
-      "nome": "conta",
-      "caminho": "act_2492793277580773",
-      "params": {
-        "fields": "amount_spent,spend_cap,funding_source_details{display_string}"
-      }
-    },
-    {
-      "nome": "tc",
-      "caminho": "120251293936350207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend,actions"
-      }
-    },
-    {
-      "nome": "v",
-      "caminho": "120251265511120207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend,actions"
-      }
-    },
-    {
-      "nome": "i_Chevrolet Cruze",
+      "nome": "i_Hyundai HB20",
       "caminho": "search",
       "params": {
         "type": "adinterest",
-        "q": "Chevrolet Cruze",
+        "q": "Hyundai HB20",
         "limit": 3,
         "locale": "pt_BR"
       }
     },
     {
-      "nome": "i_Carro de luxo",
+      "nome": "i_Hyundai",
       "caminho": "search",
       "params": {
         "type": "adinterest",
-        "q": "Carro de luxo",
+        "q": "Hyundai",
         "limit": 3,
         "locale": "pt_BR"
       }
     },
     {
-      "nome": "i_Toyota Corolla",
+      "nome": "i_Chevrolet Onix",
       "caminho": "search",
       "params": {
         "type": "adinterest",
-        "q": "Toyota Corolla",
+        "q": "Chevrolet Onix",
         "limit": 3,
         "locale": "pt_BR"
       }
     },
     {
-      "nome": "i_Honda Civic",
+      "nome": "i_Volkswagen Polo",
       "caminho": "search",
       "params": {
         "type": "adinterest",
-        "q": "Honda Civic",
+        "q": "Volkswagen Polo",
         "limit": 3,
         "locale": "pt_BR"
       }
     },
     {
-      "nome": "i_Sedã",
+      "nome": "i_Fiat Argo",
       "caminho": "search",
       "params": {
         "type": "adinterest",
-        "q": "Sedã",
+        "q": "Fiat Argo",
         "limit": 3,
         "locale": "pt_BR"
       }
     },
     {
-      "nome": "i_Chevrolet",
+      "nome": "i_Toyota Yaris",
       "caminho": "search",
       "params": {
         "type": "adinterest",
-        "q": "Chevrolet",
+        "q": "Toyota Yaris",
         "limit": 3,
         "locale": "pt_BR"
       }
     },
     {
-      "nome": "i_Mercedes-Benz",
+      "nome": "i_Chevrolet Prisma",
       "caminho": "search",
       "params": {
         "type": "adinterest",
-        "q": "Mercedes-Benz",
+        "q": "Chevrolet Prisma",
         "limit": 3,
         "locale": "pt_BR"
       }
     },
     {
-      "nome": "i_Audi",
+      "nome": "i_Volkswagen Virtus",
       "caminho": "search",
       "params": {
         "type": "adinterest",
-        "q": "Audi",
+        "q": "Volkswagen Virtus",
+        "limit": 3,
+        "locale": "pt_BR"
+      }
+    },
+    {
+      "nome": "i_Hatchback",
+      "caminho": "search",
+      "params": {
+        "type": "adinterest",
+        "q": "Hatchback",
+        "limit": 3,
+        "locale": "pt_BR"
+      }
+    },
+    {
+      "nome": "i_Carro compacto",
+      "caminho": "search",
+      "params": {
+        "type": "adinterest",
+        "q": "Carro compacto",
+        "limit": 3,
+        "locale": "pt_BR"
+      }
+    },
+    {
+      "nome": "i_Financiamento de veículos",
+      "caminho": "search",
+      "params": {
+        "type": "adinterest",
+        "q": "Financiamento de veículos",
         "limit": 3,
         "locale": "pt_BR"
       }
