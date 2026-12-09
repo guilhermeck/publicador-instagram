@@ -1,38 +1,11 @@
 {
-  "id": "alfa-0912-diag2",
+  "id": "car2-sets",
   "chamadas": [
     {
-      "nome": "ads",
-      "caminho": "act_2492793277580773/ads",
+      "nome": "s",
+      "caminho": "120251265511120207/adsets",
       "params": {
-        "fields": "name,effective_status,issues_info,adset{name,lifetime_budget,end_time,effective_status}",
-        "effective_status": "[\"ACTIVE\", \"WITH_ISSUES\", \"DISAPPROVED\", \"PENDING_REVIEW\", \"IN_PROCESS\"]",
-        "limit": 50
-      }
-    },
-    {
-      "nome": "hoje",
-      "caminho": "act_2492793277580773/insights",
-      "params": {
-        "level": "ad",
-        "date_preset": "today",
-        "fields": "campaign_name,ad_name,spend,impressions,reach,inline_link_clicks,actions"
-      }
-    },
-    {
-      "nome": "ontem",
-      "caminho": "act_2492793277580773/insights",
-      "params": {
-        "level": "campaign",
-        "date_preset": "yesterday",
-        "fields": "campaign_name,spend,actions"
-      }
-    },
-    {
-      "nome": "conta",
-      "caminho": "act_2492793277580773",
-      "params": {
-        "fields": "amount_spent,spend_cap,funding_source_details{display_string}"
+        "fields": "id,name,lifetime_budget,end_time"
       }
     }
   ]
