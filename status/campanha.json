@@ -1,7 +1,7 @@
 {
-  "id": "pausa-voyage-tcross-0912",
+  "id": "pausa-feirao-0912",
   "acao": "atualizar",
-  "objeto": "120251324474840207",
+  "objeto": "120251254195500207",
   "campos": {
     "status": "PAUSED"
   }
