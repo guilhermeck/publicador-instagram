@@ -1,26 +1,22 @@
 {
-  "id": "gol-conf",
+  "id": "alfa-hoje-1532",
   "chamadas": [
     {
-      "nome": "a",
-      "caminho": "120251265511120207/ads",
+      "nome": "h",
+      "caminho": "act_2492793277580773/insights",
       "params": {
-        "fields": "name,effective_status"
+        "level": "ad",
+        "date_preset": "today",
+        "fields": "campaign_name,ad_name,spend,actions"
       }
     },
     {
-      "nome": "s",
-      "caminho": "120251265511210207",
+      "nome": "hr",
+      "caminho": "act_2492793277580773/insights",
       "params": {
-        "fields": "lifetime_budget,end_time"
-      }
-    },
-    {
-      "nome": "g",
-      "caminho": "120251265511120207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend"
+        "date_preset": "today",
+        "fields": "actions",
+        "breakdowns": "hourly_stats_aggregated_by_advertiser_time_zone"
       }
     }
   ]
