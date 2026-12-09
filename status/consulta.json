@@ -1,139 +1,38 @@
 {
-  "id": "alfa-0912-plan",
+  "id": "alfa-0912-diag2",
   "chamadas": [
     {
-      "nome": "Feirao_maximum",
-      "caminho": "120251254195500207/insights",
+      "nome": "ads",
+      "caminho": "act_2492793277580773/ads",
       "params": {
-        "date_preset": "maximum",
-        "fields": "spend,reach,actions"
+        "fields": "name,effective_status,issues_info,adset{name,lifetime_budget,end_time,effective_status}",
+        "effective_status": "[\"ACTIVE\", \"WITH_ISSUES\", \"DISAPPROVED\", \"PENDING_REVIEW\", \"IN_PROCESS\"]",
+        "limit": 50
       }
     },
     {
-      "nome": "Feirao_today",
-      "caminho": "120251254195500207/insights",
+      "nome": "hoje",
+      "caminho": "act_2492793277580773/insights",
       "params": {
+        "level": "ad",
         "date_preset": "today",
-        "fields": "spend,reach,actions"
+        "fields": "campaign_name,ad_name,spend,impressions,reach,inline_link_clicks,actions"
       }
     },
     {
-      "nome": "HRV_maximum",
-      "caminho": "120251219518450207/insights",
+      "nome": "ontem",
+      "caminho": "act_2492793277580773/insights",
       "params": {
-        "date_preset": "maximum",
-        "fields": "spend,reach,actions"
-      }
-    },
-    {
-      "nome": "HRV_today",
-      "caminho": "120251219518450207/insights",
-      "params": {
-        "date_preset": "today",
-        "fields": "spend,reach,actions"
-      }
-    },
-    {
-      "nome": "Car1_maximum",
-      "caminho": "120251265497320207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend,reach,actions"
-      }
-    },
-    {
-      "nome": "Car1_today",
-      "caminho": "120251265497320207/insights",
-      "params": {
-        "date_preset": "today",
-        "fields": "spend,reach,actions"
-      }
-    },
-    {
-      "nome": "Car2_maximum",
-      "caminho": "120251265511120207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend,reach,actions"
-      }
-    },
-    {
-      "nome": "Car2_today",
-      "caminho": "120251265511120207/insights",
-      "params": {
-        "date_preset": "today",
-        "fields": "spend,reach,actions"
-      }
-    },
-    {
-      "nome": "Elantra_maximum",
-      "caminho": "120251285032580207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend,reach,actions"
-      }
-    },
-    {
-      "nome": "Elantra_today",
-      "caminho": "120251285032580207/insights",
-      "params": {
-        "date_preset": "today",
-        "fields": "spend,reach,actions"
-      }
-    },
-    {
-      "nome": "TCross_maximum",
-      "caminho": "120251293936350207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend,reach,actions"
-      }
-    },
-    {
-      "nome": "TCross_today",
-      "caminho": "120251293936350207/insights",
-      "params": {
-        "date_preset": "today",
-        "fields": "spend,reach,actions"
-      }
-    },
-    {
-      "nome": "Cruze_maximum",
-      "caminho": "120251342258170207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend,reach,actions"
-      }
-    },
-    {
-      "nome": "Cruze_today",
-      "caminho": "120251342258170207/insights",
-      "params": {
-        "date_preset": "today",
-        "fields": "spend,reach,actions"
-      }
-    },
-    {
-      "nome": "HB20_maximum",
-      "caminho": "120251342545250207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend,reach,actions"
-      }
-    },
-    {
-      "nome": "HB20_today",
-      "caminho": "120251342545250207/insights",
-      "params": {
-        "date_preset": "today",
-        "fields": "spend,reach,actions"
+        "level": "campaign",
+        "date_preset": "yesterday",
+        "fields": "campaign_name,spend,actions"
       }
     },
     {
       "nome": "conta",
       "caminho": "act_2492793277580773",
       "params": {
-        "fields": "funding_source_details{display_string}"
+        "fields": "amount_spent,spend_cap,funding_source_details{display_string}"
       }
     }
   ]
