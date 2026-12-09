@@ -1,23 +1,7 @@
 {
-  "id": "gol-trend-criar",
-  "acao": "completar",
-  "conta": "act_2492793277580773",
-  "campanha_id": "120251265511120207",
-  "conjunto_id": "120251265511210207",
-  "criativo": {
-    "name": "Carrossel Gol Trend 2012 - WhatsApp",
-    "object_id": "114024880297153",
-    "instagram_user_id": "17841439724629419",
-    "source_instagram_media_id": "17911031493599265",
-    "call_to_action": {
-      "type": "WHATSAPP_MESSAGE",
-      "value": {
-        "app_destination": "WHATSAPP",
-        "link": "https://api.whatsapp.com/send"
-      }
-    }
-  },
-  "anuncio": {
-    "name": "Carrossel Gol Trend 2012 - WhatsApp"
-  }
+  "id": "gol-trend-ativar",
+  "acao": "ativar",
+  "ids": [
+    "120251344940810207"
+  ]
 }
