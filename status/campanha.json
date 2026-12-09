@@ -1,9 +1,9 @@
 {
-  "id": "alfa-limite-200",
+  "id": "tcross-mais160",
   "acao": "atualizar",
-  "objeto": "act_2492793277580773",
+  "objeto": "120251293936390207",
   "campos": {
-    "spend_cap": "46463.91"
+    "lifetime_budget": 87640
   },
-  "conferir": "spend_cap,amount_spent"
+  "conferir": "effective_status,lifetime_budget,end_time"
 }
