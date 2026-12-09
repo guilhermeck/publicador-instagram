@@ -1,18 +1,11 @@
 {
-  "id": "confere-0912",
+  "id": "antigas-0912",
   "chamadas": [
-    {
-      "nome": "a",
-      "caminho": "120251293936350207/ads",
-      "params": {
-        "fields": "name,effective_status"
-      }
-    },
     {
       "nome": "c",
       "caminho": "act_2492793277580773/campaigns",
       "params": {
-        "fields": "name,effective_status",
+        "fields": "id,name,effective_status",
         "effective_status": "[\"ACTIVE\"]",
         "limit": 30
       }
