@@ -1,10 +1,8 @@
 {
-  "id": "wa-direto-cruze-ativar",
-  "acao": "ativar",
-  "ids": [
-    "120251359344260207",
-    "120251359344390207",
-    "120251359345560207",
-    "120251359347400207"
-  ]
+  "id": "wa-direto-cruze-pausa-antiga",
+  "acao": "atualizar",
+  "objeto": "120251342258170207",
+  "campos": {
+    "status": "PAUSED"
+  }
 }
