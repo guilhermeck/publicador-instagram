@@ -1,11 +1,11 @@
 {
-  "id": "confere-autofill",
+  "id": "ads-tcross-autofill",
   "chamadas": [
     {
-      "nome": "c",
-      "caminho": "1167760215747831",
+      "nome": "a",
+      "caminho": "120251293936390207/ads",
       "params": {
-        "fields": "name,page_welcome_message,call_to_action_type"
+        "fields": "id,name,status"
       }
     }
   ]
