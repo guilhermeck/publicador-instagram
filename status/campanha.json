@@ -1,22 +1,10 @@
 {
-  "id": "wa-direto-cruze-thiago",
-  "acao": "completar",
-  "conta": "act_2492793277580773",
-  "campanha_id": "120251359344260207",
-  "conjunto_id": "120251359344390207",
-  "criativo": {
-    "name": "Cruze 2018 - WhatsApp Thiago",
-    "object_id": "114024880297153",
-    "instagram_user_id": "17841439724629419",
-    "source_instagram_media_id": "17959717152319416",
-    "call_to_action": {
-      "type": "CONTACT_US",
-      "value": {
-        "link": "https://wa.me/5542998194020?text=Ol%C3%A1%21%20Vi%20o%20an%C3%BAncio%20do%20Cruze%202018%20da%20Alfa%20Ve%C3%ADculos%20e%20tenho%20interesse."
-      }
-    }
-  },
-  "anuncio": {
-    "name": "Cruze 2018 - WhatsApp Thiago"
-  }
+  "id": "wa-direto-cruze-ativar",
+  "acao": "ativar",
+  "ids": [
+    "120251359344260207",
+    "120251359344390207",
+    "120251359345560207",
+    "120251359347400207"
+  ]
 }
