@@ -1,13 +1,11 @@
 {
-  "id": "volta-ctwa-conf",
+  "id": "confere-autofill",
   "chamadas": [
     {
-      "nome": "ads",
-      "caminho": "act_2492793277580773/ads",
+      "nome": "c",
+      "caminho": "1167760215747831",
       "params": {
-        "fields": "name,effective_status,adset{lifetime_budget,end_time}",
-        "effective_status": "[\"ACTIVE\", \"IN_PROCESS\", \"PENDING_REVIEW\", \"WITH_ISSUES\", \"CAMPAIGN_PAUSED\"]",
-        "limit": 40
+        "fields": "name,page_welcome_message,call_to_action_type"
       }
     }
   ]
