@@ -1,38 +1,43 @@
 {
-  "id": "alfa-1012-manha",
+  "id": "reserva-conf",
   "chamadas": [
     {
-      "nome": "ontem",
-      "caminho": "act_2492793277580773/insights",
+      "nome": "tcross",
+      "caminho": "120251293936350207/insights",
       "params": {
-        "level": "ad",
-        "date_preset": "yesterday",
-        "fields": "campaign_name,ad_name,spend,actions"
+        "date_preset": "maximum",
+        "fields": "spend"
       }
     },
     {
-      "nome": "hoje",
-      "caminho": "act_2492793277580773/insights",
+      "nome": "gol",
+      "caminho": "120251265511120207/insights",
       "params": {
-        "level": "ad",
-        "date_preset": "today",
-        "fields": "campaign_name,ad_name,spend,actions"
+        "date_preset": "maximum",
+        "fields": "spend"
       }
     },
     {
-      "nome": "ads",
-      "caminho": "act_2492793277580773/ads",
+      "nome": "cruze",
+      "caminho": "120251342258170207/insights",
       "params": {
-        "fields": "name,effective_status",
-        "effective_status": "[\"ACTIVE\", \"IN_PROCESS\", \"WITH_ISSUES\", \"DISAPPROVED\"]",
-        "limit": 30
+        "date_preset": "maximum",
+        "fields": "spend"
+      }
+    },
+    {
+      "nome": "hb20",
+      "caminho": "120251342545250207/insights",
+      "params": {
+        "date_preset": "maximum",
+        "fields": "spend"
       }
     },
     {
       "nome": "conta",
       "caminho": "act_2492793277580773",
       "params": {
-        "fields": "funding_source_details{display_string}"
+        "fields": "amount_spent,spend_cap,funding_source_details{display_string}"
       }
     }
   ]
