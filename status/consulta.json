@@ -1,13 +1,13 @@
 {
-  "id": "conf-thiago-1501",
+  "id": "vini-check-1522",
   "chamadas": [
     {
-      "nome": "a",
-      "caminho": "act_2492793277580773/ads",
+      "nome": "d",
+      "caminho": "act_2492793277580773/insights",
       "params": {
-        "fields": "name,effective_status",
-        "effective_status": "[\"ACTIVE\", \"IN_PROCESS\"]",
-        "limit": 20
+        "time_range": "{\"since\": \"2026-12-03\", \"until\": \"2026-12-10\"}",
+        "time_increment": 1,
+        "fields": "spend,actions"
       }
     }
   ]
