@@ -1,8 +1,9 @@
 {
-  "id": "pausa-direto-cruze",
+  "id": "ajusta-ctwa-cruze",
   "acao": "atualizar",
-  "objeto": "120251359344260207",
+  "objeto": "120251342258430207",
   "campos": {
-    "status": "PAUSED"
-  }
+    "lifetime_budget": 42800
+  },
+  "conferir": "lifetime_budget,end_time"
 }
