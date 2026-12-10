@@ -1,11 +1,11 @@
 {
-  "id": "plat-fbig-cruze",
+  "id": "plat-fbig-hb20",
   "acao": "atualizar",
-  "objeto": "120251342258430207",
+  "objeto": "120251342550600207",
   "campos": {
     "targeting": {
       "age_max": 65,
-      "age_min": 25,
+      "age_min": 22,
       "flexible_spec": [
         {
           "interests": [
@@ -22,36 +22,32 @@
               "name": "Carro usado (veículo)"
             },
             {
-              "id": "6003281661725",
-              "name": "Toyota Corolla"
-            },
-            {
               "id": "6003284404179",
               "name": "Concessionária (varejista)"
             },
             {
-              "id": "6003291737802",
-              "name": "Volkswagen Jetta"
-            },
-            {
-              "id": "6003310633618",
-              "name": "Honda Civic"
+              "id": "6003289328010",
+              "name": "carro para família (automóveis)"
             },
             {
               "id": "6003397270041",
               "name": "Sedã (automóvel)"
             },
             {
-              "id": "6003430182370",
-              "name": "Hyundai Elantra"
+              "id": "6003462704144",
+              "name": "Hyundai (veículos)"
             },
             {
-              "id": "6003487849457",
-              "name": "Nissan Sentra"
+              "id": "6003480797165",
+              "name": "Volkswagen Polo"
             },
             {
-              "id": "6004048615096",
-              "name": "Veículo de luxo (veículos)"
+              "id": "6003527471195",
+              "name": "Hatch (veículo)"
+            },
+            {
+              "id": "6003536247627",
+              "name": "Toyota Yaris"
             }
           ]
         }
