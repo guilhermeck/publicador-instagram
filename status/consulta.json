@@ -1,36 +1,13 @@
 {
-  "id": "volta-ctwa-pre",
+  "id": "volta-ctwa-conf",
   "chamadas": [
     {
-      "nome": "T-Cross_d",
-      "caminho": "120251359320720207/insights",
+      "nome": "ads",
+      "caminho": "act_2492793277580773/ads",
       "params": {
-        "date_preset": "maximum",
-        "fields": "spend,inline_link_clicks"
-      }
-    },
-    {
-      "nome": "Gol Trend_d",
-      "caminho": "120251359331250207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend,inline_link_clicks"
-      }
-    },
-    {
-      "nome": "Cruze_d",
-      "caminho": "120251359344260207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend,inline_link_clicks"
-      }
-    },
-    {
-      "nome": "HB20s_d",
-      "caminho": "120251359357810207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend,inline_link_clicks"
+        "fields": "name,effective_status,adset{lifetime_budget,end_time}",
+        "effective_status": "[\"ACTIVE\", \"IN_PROCESS\", \"PENDING_REVIEW\", \"WITH_ISSUES\", \"CAMPAIGN_PAUSED\"]",
+        "limit": 40
       }
     }
   ]
