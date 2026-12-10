@@ -1,29 +1,32 @@
 {
-  "id": "plataformas-1702",
+  "id": "plat-pre",
   "chamadas": [
     {
-      "nome": "p",
-      "caminho": "act_2492793277580773/insights",
+      "nome": "tcross",
+      "caminho": "120251293936390207",
       "params": {
-        "time_range": "{\"since\": \"2026-12-01\", \"until\": \"2026-12-10\"}",
-        "fields": "spend,impressions,actions",
-        "breakdowns": "publisher_platform"
+        "fields": "targeting"
       }
     },
     {
-      "nome": "s",
+      "nome": "gol",
+      "caminho": "120251265511210207",
+      "params": {
+        "fields": "targeting"
+      }
+    },
+    {
+      "nome": "cruze",
+      "caminho": "120251342258430207",
+      "params": {
+        "fields": "targeting"
+      }
+    },
+    {
+      "nome": "hb20",
       "caminho": "120251342550600207",
       "params": {
-        "fields": "targeting{publisher_platforms,facebook_positions,instagram_positions}"
-      }
-    },
-    {
-      "nome": "h",
-      "caminho": "act_2492793277580773/ads",
-      "params": {
-        "fields": "name,effective_status",
-        "effective_status": "[\"ACTIVE\", \"IN_PROCESS\", \"PENDING_REVIEW\"]",
-        "limit": 10
+        "fields": "targeting"
       }
     }
   ]
