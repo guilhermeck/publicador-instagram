@@ -1,37 +1,13 @@
 {
-  "id": "alfa-1012-1410",
+  "id": "conf-thiago-1501",
   "chamadas": [
     {
-      "nome": "hoje",
-      "caminho": "act_2492793277580773/insights",
-      "params": {
-        "level": "ad",
-        "date_preset": "today",
-        "fields": "campaign_name,ad_name,spend,impressions,reach,inline_link_clicks,actions"
-      }
-    },
-    {
-      "nome": "ads",
+      "nome": "a",
       "caminho": "act_2492793277580773/ads",
       "params": {
-        "fields": "name,effective_status,issues_info,ad_review_feedback",
-        "effective_status": "[\"ACTIVE\", \"IN_PROCESS\", \"WITH_ISSUES\", \"DISAPPROVED\", \"PENDING_REVIEW\"]",
-        "limit": 30
-      }
-    },
-    {
-      "nome": "dez",
-      "caminho": "act_2492793277580773/insights",
-      "params": {
-        "time_range": "{\"since\": \"2026-12-01\", \"until\": \"2026-12-10\"}",
-        "fields": "spend,actions"
-      }
-    },
-    {
-      "nome": "conta",
-      "caminho": "act_2492793277580773",
-      "params": {
-        "fields": "funding_source_details{display_string}"
+        "fields": "name,effective_status",
+        "effective_status": "[\"ACTIVE\", \"IN_PROCESS\"]",
+        "limit": 20
       }
     }
   ]
