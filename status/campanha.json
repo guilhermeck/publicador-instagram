@@ -1,7 +1,8 @@
 {
-  "id": "autofill-ativar-hb20s",
-  "acao": "ativar",
-  "ids": [
-    "120251364595040207"
-  ]
+  "id": "autofill-pausa-550207",
+  "acao": "atualizar",
+  "objeto": "120251342552550207",
+  "campos": {
+    "status": "PAUSED"
+  }
 }
