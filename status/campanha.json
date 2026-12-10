@@ -1,10 +1,8 @@
 {
-  "id": "wa-direto-hb20s-ativar",
-  "acao": "ativar",
-  "ids": [
-    "120251359357810207",
-    "120251359357930207",
-    "120251359358260207",
-    "120251359361150207"
-  ]
+  "id": "wa-direto-hb20s-pausa-antiga",
+  "acao": "atualizar",
+  "objeto": "120251342545250207",
+  "campos": {
+    "status": "PAUSED"
+  }
 }
