@@ -1,7 +1,7 @@
 {
-  "id": "pausa-vinicius-hb20",
+  "id": "pausa-direto-t-cross",
   "acao": "atualizar",
-  "objeto": "120251359358260207",
+  "objeto": "120251359320720207",
   "campos": {
     "status": "PAUSED"
   }
