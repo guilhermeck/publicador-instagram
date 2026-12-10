@@ -1,9 +1,9 @@
 {
-  "id": "ads-cruze-autofill",
+  "id": "ads-hb20s-autofill",
   "chamadas": [
     {
       "nome": "a",
-      "caminho": "120251342258430207/ads",
+      "caminho": "120251342550600207/ads",
       "params": {
         "fields": "id,name,status"
       }
