@@ -1,24 +1,7 @@
 {
-  "id": "autofill-cruze",
-  "acao": "completar",
-  "conta": "act_2492793277580773",
-  "campanha_id": "120251342258170207",
-  "conjunto_id": "120251342258430207",
-  "criativo": {
-    "name": "Cruze 2018 - WhatsApp (mensagem pronta)",
-    "object_id": "114024880297153",
-    "instagram_user_id": "17841439724629419",
-    "source_instagram_media_id": "17959717152319416",
-    "call_to_action": {
-      "type": "WHATSAPP_MESSAGE",
-      "value": {
-        "app_destination": "WHATSAPP",
-        "link": "https://api.whatsapp.com/send"
-      }
-    },
-    "page_welcome_message": "{\"type\": \"VISUAL_EDITOR\", \"version\": 2, \"landing_screen_type\": \"welcome_message\", \"media_type\": \"text\", \"text_format\": {\"customer_action_type\": \"autofill_message\", \"message\": {\"autofill_message\": {\"content\": \"Olá! Vi o anúncio do Cruze 2018 da Alfa Veículos e tenho interesse. Ainda está disponível?\"}, \"text\": \"Olá! Que bom que você se interessou. Já vou te mandar fotos, vídeo e as condições.\"}}}"
-  },
-  "anuncio": {
-    "name": "Cruze 2018 - WhatsApp (mensagem pronta)"
-  }
+  "id": "autofill-ativar-cruze",
+  "acao": "ativar",
+  "ids": [
+    "120251364567000207"
+  ]
 }
