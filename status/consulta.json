@@ -1,11 +1,29 @@
 {
-  "id": "ads-hb20s-autofill",
+  "id": "plataformas-1702",
   "chamadas": [
     {
-      "nome": "a",
-      "caminho": "120251342550600207/ads",
+      "nome": "p",
+      "caminho": "act_2492793277580773/insights",
       "params": {
-        "fields": "id,name,status"
+        "time_range": "{\"since\": \"2026-12-01\", \"until\": \"2026-12-10\"}",
+        "fields": "spend,impressions,actions",
+        "breakdowns": "publisher_platform"
+      }
+    },
+    {
+      "nome": "s",
+      "caminho": "120251342550600207",
+      "params": {
+        "fields": "targeting{publisher_platforms,facebook_positions,instagram_positions}"
+      }
+    },
+    {
+      "nome": "h",
+      "caminho": "act_2492793277580773/ads",
+      "params": {
+        "fields": "name,effective_status",
+        "effective_status": "[\"ACTIVE\", \"IN_PROCESS\", \"PENDING_REVIEW\"]",
+        "limit": 10
       }
     }
   ]
