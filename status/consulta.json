@@ -1,18 +1,64 @@
 {
-  "id": "wa-diag-0939b",
+  "id": "wa-direto-pre",
   "chamadas": [
     {
-      "nome": "waba",
-      "caminho": "832843027460924/owned_whatsapp_business_accounts",
+      "nome": "T-Cross_set",
+      "caminho": "120251293936390207",
       "params": {
-        "fields": "id,name,phone_numbers{display_phone_number,verified_name,platform_type,status,code_verification_status,name_status,quality_rating}"
+        "fields": "targeting,end_time"
       }
     },
     {
-      "nome": "waba2",
-      "caminho": "832843027460924/client_whatsapp_business_accounts",
+      "nome": "T-Cross_g",
+      "caminho": "120251293936350207/insights",
       "params": {
-        "fields": "id,name,phone_numbers{display_phone_number,verified_name,platform_type,status}"
+        "date_preset": "maximum",
+        "fields": "spend"
+      }
+    },
+    {
+      "nome": "Gol Trend_set",
+      "caminho": "120251265511210207",
+      "params": {
+        "fields": "targeting,end_time"
+      }
+    },
+    {
+      "nome": "Gol Trend_g",
+      "caminho": "120251265511120207/insights",
+      "params": {
+        "date_preset": "maximum",
+        "fields": "spend"
+      }
+    },
+    {
+      "nome": "Cruze_set",
+      "caminho": "120251342258430207",
+      "params": {
+        "fields": "targeting,end_time"
+      }
+    },
+    {
+      "nome": "Cruze_g",
+      "caminho": "120251342258170207/insights",
+      "params": {
+        "date_preset": "maximum",
+        "fields": "spend"
+      }
+    },
+    {
+      "nome": "HB20s_set",
+      "caminho": "120251342550600207",
+      "params": {
+        "fields": "targeting,end_time"
+      }
+    },
+    {
+      "nome": "HB20s_g",
+      "caminho": "120251342545250207/insights",
+      "params": {
+        "date_preset": "maximum",
+        "fields": "spend"
       }
     }
   ]
