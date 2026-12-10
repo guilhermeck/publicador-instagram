@@ -1,32 +1,18 @@
 {
-  "id": "wa-diag-0939",
+  "id": "wa-diag-0939b",
   "chamadas": [
     {
-      "nome": "pag",
-      "caminho": "114024880297153",
+      "nome": "waba",
+      "caminho": "832843027460924/owned_whatsapp_business_accounts",
       "params": {
-        "fields": "name,whatsapp_number,phone,link"
+        "fields": "id,name,phone_numbers{display_phone_number,verified_name,platform_type,status,code_verification_status,name_status,quality_rating}"
       }
     },
     {
-      "nome": "conta",
-      "caminho": "act_2492793277580773",
+      "nome": "waba2",
+      "caminho": "832843027460924/client_whatsapp_business_accounts",
       "params": {
-        "fields": "business{id,name}"
-      }
-    },
-    {
-      "nome": "ad",
-      "caminho": "120251293936770207",
-      "params": {
-        "fields": "creative{object_story_spec,call_to_action_type,effective_object_story_id}"
-      }
-    },
-    {
-      "nome": "set",
-      "caminho": "120251293936390207",
-      "params": {
-        "fields": "promoted_object,destination_type"
+        "fields": "id,name,phone_numbers{display_phone_number,verified_name,platform_type,status}"
       }
     }
   ]
