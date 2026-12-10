@@ -1,22 +1,10 @@
 {
-  "id": "wa-direto-t-cross-thiago",
-  "acao": "completar",
-  "conta": "act_2492793277580773",
-  "campanha_id": "120251359320720207",
-  "conjunto_id": "120251359321090207",
-  "criativo": {
-    "name": "T-Cross 2023 - WhatsApp Thiago",
-    "object_id": "114024880297153",
-    "instagram_user_id": "17841439724629419",
-    "source_instagram_media_id": "17946526068363878",
-    "call_to_action": {
-      "type": "CONTACT_US",
-      "value": {
-        "link": "https://wa.me/5542998194020?text=Ol%C3%A1%21%20Vi%20o%20an%C3%BAncio%20do%20T-Cross%202023%20da%20Alfa%20Ve%C3%ADculos%20e%20tenho%20interesse."
-      }
-    }
-  },
-  "anuncio": {
-    "name": "T-Cross 2023 - WhatsApp Thiago"
-  }
+  "id": "wa-direto-t-cross-ativar",
+  "acao": "ativar",
+  "ids": [
+    "120251359320720207",
+    "120251359321090207",
+    "120251359321510207",
+    "120251359323860207"
+  ]
 }
