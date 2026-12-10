@@ -1,9 +1,9 @@
 {
-  "id": "ads-gol-autofill",
+  "id": "ads-cruze-autofill",
   "chamadas": [
     {
       "nome": "a",
-      "caminho": "120251265511210207/ads",
+      "caminho": "120251342258430207/ads",
       "params": {
         "fields": "id,name,status"
       }
