@@ -1,8 +1,261 @@
 {
-  "id": "wa-direto-cruze-pausa-antiga",
-  "acao": "atualizar",
-  "objeto": "120251342258170207",
-  "campos": {
-    "status": "PAUSED"
+  "id": "wa-direto-hb20s",
+  "acao": "criar",
+  "conta": "act_2492793277580773",
+  "campanha": {
+    "name": "HB20s 2016 - WhatsApp direto Vinicius/Thiago - até 24/12 (R$416,00)",
+    "objective": "OUTCOME_TRAFFIC",
+    "special_ad_categories": [],
+    "buying_type": "AUCTION"
+  },
+  "conjunto": {
+    "name": "HB20s 2016 - link WhatsApp - 18 cidades",
+    "lifetime_budget": 41600,
+    "start_time": "2026-12-10T09:50:00-0300",
+    "end_time": "2026-12-24T20:00:00-0300",
+    "billing_event": "IMPRESSIONS",
+    "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+    "optimization_goal": "LINK_CLICKS",
+    "destination_type": "WEBSITE",
+    "targeting": {
+      "age_max": 65,
+      "age_min": 22,
+      "flexible_spec": [
+        {
+          "interests": [
+            {
+              "id": "6003093132817",
+              "name": "Chevrolet"
+            },
+            {
+              "id": "6003176678152",
+              "name": "Automóveis (veículos)"
+            },
+            {
+              "id": "6003257869482",
+              "name": "Carro usado (veículo)"
+            },
+            {
+              "id": "6003284404179",
+              "name": "Concessionária (varejista)"
+            },
+            {
+              "id": "6003289328010",
+              "name": "carro para família (automóveis)"
+            },
+            {
+              "id": "6003397270041",
+              "name": "Sedã (automóvel)"
+            },
+            {
+              "id": "6003462704144",
+              "name": "Hyundai (veículos)"
+            },
+            {
+              "id": "6003480797165",
+              "name": "Volkswagen Polo"
+            },
+            {
+              "id": "6003527471195",
+              "name": "Hatch (veículo)"
+            },
+            {
+              "id": "6003536247627",
+              "name": "Toyota Yaris"
+            }
+          ]
+        }
+      ],
+      "geo_locations": {
+        "cities": [
+          {
+            "country": "BR",
+            "distance_unit": "kilometer",
+            "key": "242519",
+            "name": "Arapoti",
+            "radius": 30,
+            "region": "Paraná",
+            "region_id": "452"
+          },
+          {
+            "country": "BR",
+            "distance_unit": "kilometer",
+            "key": "248455",
+            "name": "Castro",
+            "radius": 30,
+            "region": "Paraná",
+            "region_id": "452"
+          },
+          {
+            "country": "BR",
+            "distance_unit": "kilometer",
+            "key": "250463",
+            "name": "Curiúva",
+            "radius": 30,
+            "region": "Paraná",
+            "region_id": "452"
+          },
+          {
+            "country": "BR",
+            "distance_unit": "kilometer",
+            "key": "253097",
+            "name": "Figueira",
+            "radius": 30,
+            "region": "Paraná",
+            "region_id": "452"
+          },
+          {
+            "country": "BR",
+            "distance_unit": "kilometer",
+            "key": "254780",
+            "name": "Ibaiti",
+            "radius": 30,
+            "region": "Paraná",
+            "region_id": "452"
+          },
+          {
+            "country": "BR",
+            "distance_unit": "kilometer",
+            "key": "255118",
+            "name": "Imbaú",
+            "radius": 30,
+            "region": "Paraná",
+            "region_id": "452"
+          },
+          {
+            "country": "BR",
+            "distance_unit": "kilometer",
+            "key": "256309",
+            "name": "Jaguariaíva",
+            "radius": 30,
+            "region": "Paraná",
+            "region_id": "452"
+          },
+          {
+            "country": "BR",
+            "distance_unit": "kilometer",
+            "key": "256415",
+            "name": "Japira",
+            "radius": 30,
+            "region": "Paraná",
+            "region_id": "452"
+          },
+          {
+            "country": "BR",
+            "distance_unit": "kilometer",
+            "key": "261983",
+            "name": "Ortigueira",
+            "radius": 30,
+            "region": "Paraná",
+            "region_id": "452"
+          },
+          {
+            "country": "BR",
+            "distance_unit": "kilometer",
+            "key": "263913",
+            "name": "Pinhalão",
+            "radius": 30,
+            "region": "Paraná",
+            "region_id": "452"
+          },
+          {
+            "country": "BR",
+            "distance_unit": "kilometer",
+            "key": "264635",
+            "name": "Ponta Grossa",
+            "radius": 30,
+            "region": "Paraná",
+            "region_id": "452"
+          },
+          {
+            "country": "BR",
+            "distance_unit": "kilometer",
+            "key": "266434",
+            "name": "Reserva",
+            "radius": 30,
+            "region": "Paraná",
+            "region_id": "452"
+          },
+          {
+            "country": "BR",
+            "distance_unit": "kilometer",
+            "key": "2685381",
+            "name": "Mauá da Serra",
+            "radius": 30,
+            "region": "Paraná",
+            "region_id": "452"
+          },
+          {
+            "country": "BR",
+            "distance_unit": "kilometer",
+            "key": "270340",
+            "name": "Sapopema",
+            "radius": 30,
+            "region": "Paraná",
+            "region_id": "452"
+          },
+          {
+            "country": "BR",
+            "distance_unit": "kilometer",
+            "key": "272231",
+            "name": "Telêmaco Borba",
+            "radius": 20,
+            "region": "Paraná",
+            "region_id": "452"
+          },
+          {
+            "country": "BR",
+            "distance_unit": "kilometer",
+            "key": "272400",
+            "name": "Tibagi",
+            "radius": 30,
+            "region": "Paraná",
+            "region_id": "452"
+          },
+          {
+            "country": "BR",
+            "distance_unit": "kilometer",
+            "key": "273866",
+            "name": "Ventania",
+            "radius": 30,
+            "region": "Paraná",
+            "region_id": "452"
+          },
+          {
+            "country": "BR",
+            "distance_unit": "kilometer",
+            "key": "274511",
+            "name": "Wenceslau Braz",
+            "radius": 30,
+            "region": "Paraná",
+            "region_id": "452"
+          }
+        ],
+        "location_types": [
+          "frequently_in",
+          "home",
+          "recent"
+        ]
+      },
+      "targeting_automation": {
+        "advantage_audience": 1
+      },
+      "user_age_unknown": false
+    }
+  },
+  "criativo": {
+    "name": "HB20s 2016 - WhatsApp Vinicius",
+    "object_id": "114024880297153",
+    "instagram_user_id": "17841439724629419",
+    "source_instagram_media_id": "18098816084169572",
+    "call_to_action": {
+      "type": "CONTACT_US",
+      "value": {
+        "link": "https://wa.me/5542988056270?text=Ol%C3%A1%21%20Vi%20o%20an%C3%BAncio%20do%20HB20s%202016%20da%20Alfa%20Ve%C3%ADculos%20e%20tenho%20interesse."
+      }
+    }
+  },
+  "anuncio": {
+    "name": "HB20s 2016 - WhatsApp Vinicius"
   }
 }
