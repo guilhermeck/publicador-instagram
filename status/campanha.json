@@ -1,24 +1,7 @@
 {
-  "id": "autofill-hb20s",
-  "acao": "completar",
-  "conta": "act_2492793277580773",
-  "campanha_id": "120251342545250207",
-  "conjunto_id": "120251342550600207",
-  "criativo": {
-    "name": "HB20s 2016 - WhatsApp (mensagem pronta)",
-    "object_id": "114024880297153",
-    "instagram_user_id": "17841439724629419",
-    "source_instagram_media_id": "18098816084169572",
-    "call_to_action": {
-      "type": "WHATSAPP_MESSAGE",
-      "value": {
-        "app_destination": "WHATSAPP",
-        "link": "https://api.whatsapp.com/send"
-      }
-    },
-    "page_welcome_message": "{\"type\": \"VISUAL_EDITOR\", \"version\": 2, \"landing_screen_type\": \"welcome_message\", \"media_type\": \"text\", \"text_format\": {\"customer_action_type\": \"autofill_message\", \"message\": {\"autofill_message\": {\"content\": \"Olá! Vi o anúncio do HB20s 2016 da Alfa Veículos e tenho interesse. Ainda está disponível?\"}, \"text\": \"Olá! Que bom que você se interessou. Já vou te mandar fotos, vídeo e as condições.\"}}}"
-  },
-  "anuncio": {
-    "name": "HB20s 2016 - WhatsApp (mensagem pronta)"
-  }
+  "id": "autofill-ativar-hb20s",
+  "acao": "ativar",
+  "ids": [
+    "120251364595040207"
+  ]
 }
