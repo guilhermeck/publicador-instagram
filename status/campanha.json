@@ -1,10 +1,8 @@
 {
-  "id": "wa-direto-goltrend-ativar",
-  "acao": "ativar",
-  "ids": [
-    "120251359331250207",
-    "120251359331500207",
-    "120251359333370207",
-    "120251359338420207"
-  ]
+  "id": "wa-direto-goltrend-pausa-antiga",
+  "acao": "atualizar",
+  "objeto": "120251265511120207",
+  "campos": {
+    "status": "PAUSED"
+  }
 }
