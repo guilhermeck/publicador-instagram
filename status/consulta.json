@@ -1,43 +1,131 @@
 {
-  "id": "reserva-conf",
+  "id": "revisao-0936",
   "chamadas": [
     {
-      "nome": "tcross",
+      "nome": "T-Cross_s",
+      "caminho": "120251293936350207/adsets",
+      "params": {
+        "fields": "lifetime_budget,end_time,effective_status"
+      }
+    },
+    {
+      "nome": "T-Cross_a",
+      "caminho": "120251293936350207/ads",
+      "params": {
+        "fields": "name,effective_status"
+      }
+    },
+    {
+      "nome": "T-Cross_t",
       "caminho": "120251293936350207/insights",
       "params": {
         "date_preset": "maximum",
-        "fields": "spend"
+        "fields": "spend,actions"
       }
     },
     {
-      "nome": "gol",
+      "nome": "T-Cross_h",
+      "caminho": "120251293936350207/insights",
+      "params": {
+        "date_preset": "today",
+        "fields": "spend,actions"
+      }
+    },
+    {
+      "nome": "Gol Trend_s",
+      "caminho": "120251265511120207/adsets",
+      "params": {
+        "fields": "lifetime_budget,end_time,effective_status"
+      }
+    },
+    {
+      "nome": "Gol Trend_a",
+      "caminho": "120251265511120207/ads",
+      "params": {
+        "fields": "name,effective_status"
+      }
+    },
+    {
+      "nome": "Gol Trend_t",
       "caminho": "120251265511120207/insights",
       "params": {
         "date_preset": "maximum",
-        "fields": "spend"
+        "fields": "spend,actions"
       }
     },
     {
-      "nome": "cruze",
+      "nome": "Gol Trend_h",
+      "caminho": "120251265511120207/insights",
+      "params": {
+        "date_preset": "today",
+        "fields": "spend,actions"
+      }
+    },
+    {
+      "nome": "Cruze_s",
+      "caminho": "120251342258170207/adsets",
+      "params": {
+        "fields": "lifetime_budget,end_time,effective_status"
+      }
+    },
+    {
+      "nome": "Cruze_a",
+      "caminho": "120251342258170207/ads",
+      "params": {
+        "fields": "name,effective_status"
+      }
+    },
+    {
+      "nome": "Cruze_t",
       "caminho": "120251342258170207/insights",
       "params": {
         "date_preset": "maximum",
-        "fields": "spend"
+        "fields": "spend,actions"
       }
     },
     {
-      "nome": "hb20",
+      "nome": "Cruze_h",
+      "caminho": "120251342258170207/insights",
+      "params": {
+        "date_preset": "today",
+        "fields": "spend,actions"
+      }
+    },
+    {
+      "nome": "HB20s_s",
+      "caminho": "120251342545250207/adsets",
+      "params": {
+        "fields": "lifetime_budget,end_time,effective_status"
+      }
+    },
+    {
+      "nome": "HB20s_a",
+      "caminho": "120251342545250207/ads",
+      "params": {
+        "fields": "name,effective_status"
+      }
+    },
+    {
+      "nome": "HB20s_t",
       "caminho": "120251342545250207/insights",
       "params": {
         "date_preset": "maximum",
-        "fields": "spend"
+        "fields": "spend,actions"
       }
     },
     {
-      "nome": "conta",
+      "nome": "HB20s_h",
+      "caminho": "120251342545250207/insights",
+      "params": {
+        "date_preset": "today",
+        "fields": "spend,actions"
+      }
+    },
+    {
+      "nome": "c",
       "caminho": "act_2492793277580773",
       "params": {
-        "fields": "amount_spent,spend_cap,funding_source_details{display_string}"
+        "fields": "funding_source_details{display_string}"
       }
     }
   ]
