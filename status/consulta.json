@@ -1,131 +1,32 @@
 {
-  "id": "revisao-0936",
+  "id": "wa-diag-0939",
   "chamadas": [
     {
-      "nome": "T-Cross_s",
-      "caminho": "120251293936350207/adsets",
+      "nome": "pag",
+      "caminho": "114024880297153",
       "params": {
-        "fields": "lifetime_budget,end_time,effective_status"
+        "fields": "name,whatsapp_number,phone,link"
       }
     },
     {
-      "nome": "T-Cross_a",
-      "caminho": "120251293936350207/ads",
-      "params": {
-        "fields": "name,effective_status"
-      }
-    },
-    {
-      "nome": "T-Cross_t",
-      "caminho": "120251293936350207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend,actions"
-      }
-    },
-    {
-      "nome": "T-Cross_h",
-      "caminho": "120251293936350207/insights",
-      "params": {
-        "date_preset": "today",
-        "fields": "spend,actions"
-      }
-    },
-    {
-      "nome": "Gol Trend_s",
-      "caminho": "120251265511120207/adsets",
-      "params": {
-        "fields": "lifetime_budget,end_time,effective_status"
-      }
-    },
-    {
-      "nome": "Gol Trend_a",
-      "caminho": "120251265511120207/ads",
-      "params": {
-        "fields": "name,effective_status"
-      }
-    },
-    {
-      "nome": "Gol Trend_t",
-      "caminho": "120251265511120207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend,actions"
-      }
-    },
-    {
-      "nome": "Gol Trend_h",
-      "caminho": "120251265511120207/insights",
-      "params": {
-        "date_preset": "today",
-        "fields": "spend,actions"
-      }
-    },
-    {
-      "nome": "Cruze_s",
-      "caminho": "120251342258170207/adsets",
-      "params": {
-        "fields": "lifetime_budget,end_time,effective_status"
-      }
-    },
-    {
-      "nome": "Cruze_a",
-      "caminho": "120251342258170207/ads",
-      "params": {
-        "fields": "name,effective_status"
-      }
-    },
-    {
-      "nome": "Cruze_t",
-      "caminho": "120251342258170207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend,actions"
-      }
-    },
-    {
-      "nome": "Cruze_h",
-      "caminho": "120251342258170207/insights",
-      "params": {
-        "date_preset": "today",
-        "fields": "spend,actions"
-      }
-    },
-    {
-      "nome": "HB20s_s",
-      "caminho": "120251342545250207/adsets",
-      "params": {
-        "fields": "lifetime_budget,end_time,effective_status"
-      }
-    },
-    {
-      "nome": "HB20s_a",
-      "caminho": "120251342545250207/ads",
-      "params": {
-        "fields": "name,effective_status"
-      }
-    },
-    {
-      "nome": "HB20s_t",
-      "caminho": "120251342545250207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend,actions"
-      }
-    },
-    {
-      "nome": "HB20s_h",
-      "caminho": "120251342545250207/insights",
-      "params": {
-        "date_preset": "today",
-        "fields": "spend,actions"
-      }
-    },
-    {
-      "nome": "c",
+      "nome": "conta",
       "caminho": "act_2492793277580773",
       "params": {
-        "fields": "funding_source_details{display_string}"
+        "fields": "business{id,name}"
+      }
+    },
+    {
+      "nome": "ad",
+      "caminho": "120251293936770207",
+      "params": {
+        "fields": "creative{object_story_spec,call_to_action_type,effective_object_story_id}"
+      }
+    },
+    {
+      "nome": "set",
+      "caminho": "120251293936390207",
+      "params": {
+        "fields": "promoted_object,destination_type"
       }
     }
   ]
