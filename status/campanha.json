@@ -1,22 +1,10 @@
 {
-  "id": "wa-direto-hb20s-thiago",
-  "acao": "completar",
-  "conta": "act_2492793277580773",
-  "campanha_id": "120251359357810207",
-  "conjunto_id": "120251359357930207",
-  "criativo": {
-    "name": "HB20s 2016 - WhatsApp Thiago",
-    "object_id": "114024880297153",
-    "instagram_user_id": "17841439724629419",
-    "source_instagram_media_id": "18098816084169572",
-    "call_to_action": {
-      "type": "CONTACT_US",
-      "value": {
-        "link": "https://wa.me/5542998194020?text=Ol%C3%A1%21%20Vi%20o%20an%C3%BAncio%20do%20HB20s%202016%20da%20Alfa%20Ve%C3%ADculos%20e%20tenho%20interesse."
-      }
-    }
-  },
-  "anuncio": {
-    "name": "HB20s 2016 - WhatsApp Thiago"
-  }
+  "id": "wa-direto-hb20s-ativar",
+  "acao": "ativar",
+  "ids": [
+    "120251359357810207",
+    "120251359357930207",
+    "120251359358260207",
+    "120251359361150207"
+  ]
 }
