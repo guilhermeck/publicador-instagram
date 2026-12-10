@@ -1,64 +1,37 @@
 {
-  "id": "wa-direto-pre",
+  "id": "alfa-1012-1410",
   "chamadas": [
     {
-      "nome": "T-Cross_set",
-      "caminho": "120251293936390207",
+      "nome": "hoje",
+      "caminho": "act_2492793277580773/insights",
       "params": {
-        "fields": "targeting,end_time"
+        "level": "ad",
+        "date_preset": "today",
+        "fields": "campaign_name,ad_name,spend,impressions,reach,inline_link_clicks,actions"
       }
     },
     {
-      "nome": "T-Cross_g",
-      "caminho": "120251293936350207/insights",
+      "nome": "ads",
+      "caminho": "act_2492793277580773/ads",
       "params": {
-        "date_preset": "maximum",
-        "fields": "spend"
+        "fields": "name,effective_status,issues_info,ad_review_feedback",
+        "effective_status": "[\"ACTIVE\", \"IN_PROCESS\", \"WITH_ISSUES\", \"DISAPPROVED\", \"PENDING_REVIEW\"]",
+        "limit": 30
       }
     },
     {
-      "nome": "Gol Trend_set",
-      "caminho": "120251265511210207",
+      "nome": "dez",
+      "caminho": "act_2492793277580773/insights",
       "params": {
-        "fields": "targeting,end_time"
+        "time_range": "{\"since\": \"2026-12-01\", \"until\": \"2026-12-10\"}",
+        "fields": "spend,actions"
       }
     },
     {
-      "nome": "Gol Trend_g",
-      "caminho": "120251265511120207/insights",
+      "nome": "conta",
+      "caminho": "act_2492793277580773",
       "params": {
-        "date_preset": "maximum",
-        "fields": "spend"
-      }
-    },
-    {
-      "nome": "Cruze_set",
-      "caminho": "120251342258430207",
-      "params": {
-        "fields": "targeting,end_time"
-      }
-    },
-    {
-      "nome": "Cruze_g",
-      "caminho": "120251342258170207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend"
-      }
-    },
-    {
-      "nome": "HB20s_set",
-      "caminho": "120251342550600207",
-      "params": {
-        "fields": "targeting,end_time"
-      }
-    },
-    {
-      "nome": "HB20s_g",
-      "caminho": "120251342545250207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend"
+        "fields": "funding_source_details{display_string}"
       }
     }
   ]
