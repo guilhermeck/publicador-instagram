@@ -1,8 +1,9 @@
 {
-  "id": "pausa-direto-hb20s",
+  "id": "ajusta-ctwa-hb20s",
   "acao": "atualizar",
-  "objeto": "120251359357810207",
+  "objeto": "120251342550600207",
   "campos": {
-    "status": "PAUSED"
-  }
+    "lifetime_budget": 43000
+  },
+  "conferir": "lifetime_budget,end_time"
 }
