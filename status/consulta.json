@@ -1,20 +1,12 @@
 {
-  "id": "bmw-e-estoque",
+  "id": "bmw-verba",
   "chamadas": [
     {
       "nome": "c",
       "caminho": "act_2492793277580773/campaigns",
       "params": {
-        "fields": "name,effective_status,stop_time",
+        "fields": "id,name,effective_status,lifetime_budget,daily_budget,start_time,stop_time",
         "limit": 40
-      }
-    },
-    {
-      "nome": "m",
-      "caminho": "17841439724629419/media",
-      "params": {
-        "fields": "id,permalink,media_type,timestamp,caption,like_count,comments_count",
-        "limit": 30
       }
     }
   ]
