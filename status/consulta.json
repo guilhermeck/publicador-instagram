@@ -1,88 +1,20 @@
 {
-  "id": "alfa-1112-sexta",
+  "id": "bmw-e-estoque",
   "chamadas": [
     {
-      "nome": "T-Cross_d",
-      "caminho": "120251293936350207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "time_increment": 1,
-        "fields": "spend,ctr,actions"
-      }
-    },
-    {
-      "nome": "T-Cross_t",
-      "caminho": "120251293936350207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend,ctr,actions"
-      }
-    },
-    {
-      "nome": "Gol Trend_d",
-      "caminho": "120251265511120207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "time_increment": 1,
-        "fields": "spend,ctr,actions"
-      }
-    },
-    {
-      "nome": "Gol Trend_t",
-      "caminho": "120251265511120207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend,ctr,actions"
-      }
-    },
-    {
-      "nome": "Cruze_d",
-      "caminho": "120251342258170207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "time_increment": 1,
-        "fields": "spend,ctr,actions"
-      }
-    },
-    {
-      "nome": "Cruze_t",
-      "caminho": "120251342258170207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend,ctr,actions"
-      }
-    },
-    {
-      "nome": "HB20s_d",
-      "caminho": "120251342545250207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "time_increment": 1,
-        "fields": "spend,ctr,actions"
-      }
-    },
-    {
-      "nome": "HB20s_t",
-      "caminho": "120251342545250207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend,ctr,actions"
-      }
-    },
-    {
-      "nome": "ads",
-      "caminho": "act_2492793277580773/ads",
-      "params": {
-        "fields": "name,effective_status",
-        "effective_status": "[\"ACTIVE\", \"IN_PROCESS\", \"WITH_ISSUES\", \"DISAPPROVED\", \"PENDING_REVIEW\"]",
-        "limit": 15
-      }
-    },
-    {
       "nome": "c",
-      "caminho": "act_2492793277580773",
+      "caminho": "act_2492793277580773/campaigns",
       "params": {
-        "fields": "funding_source_details{display_string}"
+        "fields": "name,effective_status,stop_time",
+        "limit": 40
+      }
+    },
+    {
+      "nome": "m",
+      "caminho": "17841439724629419/media",
+      "params": {
+        "fields": "id,permalink,media_type,timestamp,caption,like_count,comments_count",
+        "limit": 30
       }
     }
   ]
