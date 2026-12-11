@@ -1,12 +1,19 @@
 {
-  "id": "bmw-verba",
+  "id": "bmw-verba2",
   "chamadas": [
     {
-      "nome": "c",
-      "caminho": "act_2492793277580773/campaigns",
+      "nome": "120250924584380207_s",
+      "caminho": "120250924584380207/adsets",
       "params": {
-        "fields": "id,name,effective_status,lifetime_budget,daily_budget,start_time,stop_time",
-        "limit": 40
+        "fields": "name,lifetime_budget,daily_budget,start_time,end_time"
+      }
+    },
+    {
+      "nome": "120250924584380207_i",
+      "caminho": "120250924584380207/insights",
+      "params": {
+        "date_preset": "maximum",
+        "fields": "spend,actions"
       }
     }
   ]
