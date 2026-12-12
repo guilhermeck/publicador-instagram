@@ -1,41 +1,26 @@
 {
-  "id": "tcross-alerta-0937",
+  "id": "troca-1212-pre",
   "chamadas": [
     {
-      "nome": "camp",
-      "caminho": "120251293936350207",
-      "params": {
-        "fields": "name,effective_status,issues_info,recommendations"
-      }
-    },
-    {
-      "nome": "set",
-      "caminho": "120251293936390207",
-      "params": {
-        "fields": "effective_status,issues_info,recommendations,learning_stage_info,lifetime_budget,end_time"
-      }
-    },
-    {
-      "nome": "ads",
-      "caminho": "120251293936390207/ads",
-      "params": {
-        "fields": "name,status,effective_status,issues_info,ad_review_feedback,recommendations"
-      }
-    },
-    {
-      "nome": "hoje",
+      "nome": "tc",
       "caminho": "120251293936350207/insights",
       "params": {
-        "date_preset": "today",
-        "fields": "spend,impressions,frequency,ctr,actions"
+        "date_preset": "maximum",
+        "fields": "spend"
       }
     },
     {
-      "nome": "7d",
-      "caminho": "120251293936350207/insights",
+      "nome": "gol",
+      "caminho": "120251265511210207",
       "params": {
-        "date_preset": "last_7d",
-        "fields": "reach,frequency"
+        "fields": "targeting,lifetime_budget"
+      }
+    },
+    {
+      "nome": "cruze",
+      "caminho": "120251342258430207",
+      "params": {
+        "fields": "lifetime_budget"
       }
     }
   ]
