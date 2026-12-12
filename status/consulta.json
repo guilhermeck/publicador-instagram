@@ -1,88 +1,41 @@
 {
-  "id": "alfa-1212-0902",
+  "id": "tcross-alerta-0937",
   "chamadas": [
     {
-      "nome": "T-Cross",
-      "caminho": "120251293936350207/insights",
+      "nome": "camp",
+      "caminho": "120251293936350207",
       "params": {
-        "time_range": "{\"since\": \"2026-12-10\", \"until\": \"2026-12-12\"}",
-        "time_increment": 1,
-        "fields": "spend,actions"
+        "fields": "name,effective_status,issues_info,recommendations"
       }
     },
     {
-      "nome": "T-Cross_t",
-      "caminho": "120251293936350207/insights",
+      "nome": "set",
+      "caminho": "120251293936390207",
       "params": {
-        "date_preset": "maximum",
-        "fields": "spend,actions"
-      }
-    },
-    {
-      "nome": "Gol Trend",
-      "caminho": "120251265511120207/insights",
-      "params": {
-        "time_range": "{\"since\": \"2026-12-10\", \"until\": \"2026-12-12\"}",
-        "time_increment": 1,
-        "fields": "spend,actions"
-      }
-    },
-    {
-      "nome": "Gol Trend_t",
-      "caminho": "120251265511120207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend,actions"
-      }
-    },
-    {
-      "nome": "Cruze",
-      "caminho": "120251342258170207/insights",
-      "params": {
-        "time_range": "{\"since\": \"2026-12-10\", \"until\": \"2026-12-12\"}",
-        "time_increment": 1,
-        "fields": "spend,actions"
-      }
-    },
-    {
-      "nome": "Cruze_t",
-      "caminho": "120251342258170207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend,actions"
-      }
-    },
-    {
-      "nome": "HB20s",
-      "caminho": "120251342545250207/insights",
-      "params": {
-        "time_range": "{\"since\": \"2026-12-10\", \"until\": \"2026-12-12\"}",
-        "time_increment": 1,
-        "fields": "spend,actions"
-      }
-    },
-    {
-      "nome": "HB20s_t",
-      "caminho": "120251342545250207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend,actions"
+        "fields": "effective_status,issues_info,recommendations,learning_stage_info,lifetime_budget,end_time"
       }
     },
     {
       "nome": "ads",
-      "caminho": "act_2492793277580773/ads",
+      "caminho": "120251293936390207/ads",
       "params": {
-        "fields": "name,effective_status",
-        "effective_status": "[\"ACTIVE\", \"IN_PROCESS\", \"DISAPPROVED\", \"PENDING_REVIEW\"]",
-        "limit": 10
+        "fields": "name,status,effective_status,issues_info,ad_review_feedback,recommendations"
       }
     },
     {
-      "nome": "c",
-      "caminho": "act_2492793277580773",
+      "nome": "hoje",
+      "caminho": "120251293936350207/insights",
       "params": {
-        "fields": "funding_source_details{display_string}"
+        "date_preset": "today",
+        "fields": "spend,impressions,frequency,ctr,actions"
+      }
+    },
+    {
+      "nome": "7d",
+      "caminho": "120251293936350207/insights",
+      "params": {
+        "date_preset": "last_7d",
+        "fields": "reach,frequency"
       }
     }
   ]
