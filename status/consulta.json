@@ -1,19 +1,88 @@
 {
-  "id": "bmw-verba2",
+  "id": "alfa-1212-0902",
   "chamadas": [
     {
-      "nome": "120250924584380207_s",
-      "caminho": "120250924584380207/adsets",
+      "nome": "T-Cross",
+      "caminho": "120251293936350207/insights",
       "params": {
-        "fields": "name,lifetime_budget,daily_budget,start_time,end_time"
+        "time_range": "{\"since\": \"2026-12-10\", \"until\": \"2026-12-12\"}",
+        "time_increment": 1,
+        "fields": "spend,actions"
       }
     },
     {
-      "nome": "120250924584380207_i",
-      "caminho": "120250924584380207/insights",
+      "nome": "T-Cross_t",
+      "caminho": "120251293936350207/insights",
       "params": {
         "date_preset": "maximum",
         "fields": "spend,actions"
+      }
+    },
+    {
+      "nome": "Gol Trend",
+      "caminho": "120251265511120207/insights",
+      "params": {
+        "time_range": "{\"since\": \"2026-12-10\", \"until\": \"2026-12-12\"}",
+        "time_increment": 1,
+        "fields": "spend,actions"
+      }
+    },
+    {
+      "nome": "Gol Trend_t",
+      "caminho": "120251265511120207/insights",
+      "params": {
+        "date_preset": "maximum",
+        "fields": "spend,actions"
+      }
+    },
+    {
+      "nome": "Cruze",
+      "caminho": "120251342258170207/insights",
+      "params": {
+        "time_range": "{\"since\": \"2026-12-10\", \"until\": \"2026-12-12\"}",
+        "time_increment": 1,
+        "fields": "spend,actions"
+      }
+    },
+    {
+      "nome": "Cruze_t",
+      "caminho": "120251342258170207/insights",
+      "params": {
+        "date_preset": "maximum",
+        "fields": "spend,actions"
+      }
+    },
+    {
+      "nome": "HB20s",
+      "caminho": "120251342545250207/insights",
+      "params": {
+        "time_range": "{\"since\": \"2026-12-10\", \"until\": \"2026-12-12\"}",
+        "time_increment": 1,
+        "fields": "spend,actions"
+      }
+    },
+    {
+      "nome": "HB20s_t",
+      "caminho": "120251342545250207/insights",
+      "params": {
+        "date_preset": "maximum",
+        "fields": "spend,actions"
+      }
+    },
+    {
+      "nome": "ads",
+      "caminho": "act_2492793277580773/ads",
+      "params": {
+        "fields": "name,effective_status",
+        "effective_status": "[\"ACTIVE\", \"IN_PROCESS\", \"DISAPPROVED\", \"PENDING_REVIEW\"]",
+        "limit": 10
+      }
+    },
+    {
+      "nome": "c",
+      "caminho": "act_2492793277580773",
+      "params": {
+        "fields": "funding_source_details{display_string}"
       }
     }
   ]
