@@ -1,26 +1,122 @@
 {
-  "id": "troca-1212-pre",
+  "id": "alfa-1212-10h",
   "chamadas": [
     {
-      "nome": "tc",
+      "nome": "T-Cross",
+      "caminho": "120251293936350207/insights",
+      "params": {
+        "time_range": "{\"since\": \"2026-12-10\", \"until\": \"2026-12-12\"}",
+        "time_increment": 1,
+        "fields": "spend,actions"
+      }
+    },
+    {
+      "nome": "Gol Trend",
+      "caminho": "120251265511120207/insights",
+      "params": {
+        "time_range": "{\"since\": \"2026-12-10\", \"until\": \"2026-12-12\"}",
+        "time_increment": 1,
+        "fields": "spend,actions"
+      }
+    },
+    {
+      "nome": "Cruze",
+      "caminho": "120251342258170207/insights",
+      "params": {
+        "time_range": "{\"since\": \"2026-12-10\", \"until\": \"2026-12-12\"}",
+        "time_increment": 1,
+        "fields": "spend,actions"
+      }
+    },
+    {
+      "nome": "HB20s",
+      "caminho": "120251342545250207/insights",
+      "params": {
+        "time_range": "{\"since\": \"2026-12-10\", \"until\": \"2026-12-12\"}",
+        "time_increment": 1,
+        "fields": "spend,actions"
+      }
+    },
+    {
+      "nome": "Classic",
+      "caminho": "120251389734590207/insights",
+      "params": {
+        "time_range": "{\"since\": \"2026-12-10\", \"until\": \"2026-12-12\"}",
+        "time_increment": 1,
+        "fields": "spend,actions"
+      }
+    },
+    {
+      "nome": "Cobalt",
+      "caminho": "120251389748790207/insights",
+      "params": {
+        "time_range": "{\"since\": \"2026-12-10\", \"until\": \"2026-12-12\"}",
+        "time_increment": 1,
+        "fields": "spend,actions"
+      }
+    },
+    {
+      "nome": "T-Cross_t",
       "caminho": "120251293936350207/insights",
       "params": {
         "date_preset": "maximum",
-        "fields": "spend"
+        "fields": "spend,actions"
       }
     },
     {
-      "nome": "gol",
-      "caminho": "120251265511210207",
+      "nome": "Gol Trend_t",
+      "caminho": "120251265511120207/insights",
       "params": {
-        "fields": "targeting,lifetime_budget"
+        "date_preset": "maximum",
+        "fields": "spend,actions"
       }
     },
     {
-      "nome": "cruze",
-      "caminho": "120251342258430207",
+      "nome": "Cruze_t",
+      "caminho": "120251342258170207/insights",
       "params": {
-        "fields": "lifetime_budget"
+        "date_preset": "maximum",
+        "fields": "spend,actions"
+      }
+    },
+    {
+      "nome": "HB20s_t",
+      "caminho": "120251342545250207/insights",
+      "params": {
+        "date_preset": "maximum",
+        "fields": "spend,actions"
+      }
+    },
+    {
+      "nome": "Classic_t",
+      "caminho": "120251389734590207/insights",
+      "params": {
+        "date_preset": "maximum",
+        "fields": "spend,actions"
+      }
+    },
+    {
+      "nome": "Cobalt_t",
+      "caminho": "120251389748790207/insights",
+      "params": {
+        "date_preset": "maximum",
+        "fields": "spend,actions"
+      }
+    },
+    {
+      "nome": "ads",
+      "caminho": "act_2492793277580773/ads",
+      "params": {
+        "fields": "name,effective_status",
+        "effective_status": "[\"ACTIVE\", \"IN_PROCESS\", \"DISAPPROVED\", \"PENDING_REVIEW\"]",
+        "limit": 10
+      }
+    },
+    {
+      "nome": "c",
+      "caminho": "act_2492793277580773",
+      "params": {
+        "fields": "funding_source_details{display_string}"
       }
     }
   ]
