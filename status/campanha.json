@@ -1,9 +1,9 @@
 {
-  "id": "cruze-menos150",
+  "id": "gol-mais150",
   "acao": "atualizar",
-  "objeto": "120251342258430207",
+  "objeto": "120251265511210207",
   "campos": {
-    "lifetime_budget": 27800
+    "lifetime_budget": 42700
   },
   "conferir": "lifetime_budget,end_time"
 }
