@@ -1,27 +1,11 @@
 {
-  "id": "prisma-pre",
+  "id": "prisma-fotos",
   "chamadas": [
     {
       "nome": "m",
-      "caminho": "17841439724629419/media",
+      "caminho": "18113438947935816",
       "params": {
-        "fields": "id,permalink,media_type,timestamp,caption,like_count,comments_count",
-        "limit": 8
-      }
-    },
-    {
-      "nome": "set",
-      "caminho": "120251265511210207",
-      "params": {
-        "fields": "lifetime_budget,end_time,effective_status"
-      }
-    },
-    {
-      "nome": "g",
-      "caminho": "120251265511120207/insights",
-      "params": {
-        "date_preset": "maximum",
-        "fields": "spend,actions"
+        "fields": "caption,children{id,media_type,media_url}"
       }
     }
   ]
