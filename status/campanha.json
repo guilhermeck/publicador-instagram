@@ -1,24 +1,163 @@
 {
-  "id": "prisma-criar",
+  "id": "prisma-criar2",
   "acao": "completar",
   "conta": "act_2492793277580773",
   "campanha_id": "120251265511120207",
   "conjunto_id": "120251265511210207",
   "criativo": {
-    "name": "Chevrolet Prisma LT 1.4 Automático 2019 - WhatsApp (mensagem pronta)",
-    "object_id": "114024880297153",
-    "instagram_user_id": "17841439724629419",
-    "source_instagram_media_id": "18113438947935816",
-    "call_to_action": {
-      "type": "WHATSAPP_MESSAGE",
-      "value": {
-        "app_destination": "WHATSAPP",
-        "link": "https://api.whatsapp.com/send"
+    "name": "Prisma LT Aut. 2019 - carrossel 10 fotos - WhatsApp (mensagem pronta)",
+    "object_story_spec": {
+      "page_id": "114024880297153",
+      "instagram_user_id": "17841439724629419",
+      "link_data": {
+        "link": "https://api.whatsapp.com/send",
+        "message": "🚘🔥 CHEVROLET PRISMA LT 1.4 AUTOMÁTICO 2019!\n\nConforto, praticidade e qualidade para você sair de carro novo!\n\n✅ Motor 1.4\n✅ Câmbio automático\n✅ Completo\n✅ Ar quente\n✅ Pneus bons\n✅ Rodas de liga leve\n✅ Vidros elétricos\n\n💰 APENAS R$ 62.900,00!\n\n🏦 Possibilidade de financiamento 100%, sujeito à aprovação de crédito!\n\n👉 NÃO PERCA ESSA OPORTUNIDADE! CHAME AGORA E FAÇA SUA SIMULAÇÃO!\n\n📲 Vinicius: (42) 9 8805-6270\n📲 Thiago: (42) 9 9819-4020",
+        "child_attachments": [
+          {
+            "link": "https://api.whatsapp.com/send",
+            "picture": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/954633236_18119869415324155_507205592498479035_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=BKMQmvgUZdwQ7kNvwFvgEkD&_nc_oc=Adp7Qd3ho0DCzDOvRXQ5-jgpeY_y30HJaqcq2BgksXJTIwX8addlLzwOutItp5zTnck&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AIZKd-4EAAAA&_nc_gid=7WaoSRKlQGxXtWDjcMSv7g&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQW9er0omsStR70mycNtIiIglhhp3NF00F9neohBJe_Q7A&oe=6B26423F",
+            "name": "Prisma LT Automático 2019",
+            "description": "R$ 62.900 · financia 100%",
+            "call_to_action": {
+              "type": "WHATSAPP_MESSAGE",
+              "value": {
+                "app_destination": "WHATSAPP",
+                "link": "https://api.whatsapp.com/send"
+              }
+            }
+          },
+          {
+            "link": "https://api.whatsapp.com/send",
+            "picture": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/955496463_18119869442324155_661375791011034166_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=2Ruafsrb4poQ7kNvwHNNh31&_nc_oc=Adqp3HcF3GIDxf5TxY5BF6VIdNPs8_BF6EjEofIVLh7RYrqInVUUVE3l7aBvExih9-U&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AIZKd-4EAAAA&_nc_gid=7WaoSRKlQGxXtWDjcMSv7g&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWEpXeTdWjQIP5BGgAcBx_lGoD-_NCWStBQagPL9crZuw&oe=6B263C32",
+            "name": "Prisma LT Automático 2019",
+            "description": "R$ 62.900 · financia 100%",
+            "call_to_action": {
+              "type": "WHATSAPP_MESSAGE",
+              "value": {
+                "app_destination": "WHATSAPP",
+                "link": "https://api.whatsapp.com/send"
+              }
+            }
+          },
+          {
+            "link": "https://api.whatsapp.com/send",
+            "picture": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/961633727_18119869469324155_3626288086918541717_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=kPRSgv-D9UkQ7kNvwHD2dxB&_nc_oc=AdqPdBOG_CS1oULsJOrelD05eYavQbVlYVBvkGPZmbbbJ3OV0chJZT237ceeZh2Mtww&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AIZKd-4EAAAA&_nc_gid=7WaoSRKlQGxXtWDjcMSv7g&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXQB5VlrGMSykfJkXKLla16y4gY7vm__Kkwg9YFfVhsEg&oe=6B264D0D",
+            "name": "Prisma LT Automático 2019",
+            "description": "R$ 62.900 · financia 100%",
+            "call_to_action": {
+              "type": "WHATSAPP_MESSAGE",
+              "value": {
+                "app_destination": "WHATSAPP",
+                "link": "https://api.whatsapp.com/send"
+              }
+            }
+          },
+          {
+            "link": "https://api.whatsapp.com/send",
+            "picture": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/958182165_18119869496324155_6652337589823376750_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=_5SKBqjhDBQQ7kNvwG1gZYk&_nc_oc=Adp5iBq4aDNjbZ0US0mkbrsHhKjc-bsPKmdDJTlQwJXG_Zlbw2ToBa9RNm9fEb2GqnM&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AIZKd-4EAAAA&_nc_gid=7WaoSRKlQGxXtWDjcMSv7g&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXECFdbG1bUnl6HcTF5dfGzQWCCMIWES9LSQRrFOYkfVA&oe=6B263EDD",
+            "name": "Prisma LT Automático 2019",
+            "description": "R$ 62.900 · financia 100%",
+            "call_to_action": {
+              "type": "WHATSAPP_MESSAGE",
+              "value": {
+                "app_destination": "WHATSAPP",
+                "link": "https://api.whatsapp.com/send"
+              }
+            }
+          },
+          {
+            "link": "https://api.whatsapp.com/send",
+            "picture": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/958181997_18119869523324155_3189764320216643226_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=WC3LBB7a1sEQ7kNvwE-RUtB&_nc_oc=AdqpVNfMQBK05UeDV5anYI7D4jG0ERC_WE-ktc6zZ9tOuu1vcdSUJpRjNgQfuyBwf2U&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AIZKd-4EAAAA&_nc_gid=7WaoSRKlQGxXtWDjcMSv7g&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXKxBnWbY33gcDmm3oVkHGDfczD0xgG2hf1CrSTl1LC-Q&oe=6B264D7F",
+            "name": "Prisma LT Automático 2019",
+            "description": "R$ 62.900 · financia 100%",
+            "call_to_action": {
+              "type": "WHATSAPP_MESSAGE",
+              "value": {
+                "app_destination": "WHATSAPP",
+                "link": "https://api.whatsapp.com/send"
+              }
+            }
+          },
+          {
+            "link": "https://api.whatsapp.com/send",
+            "picture": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/958231642_18119869547324155_5454285209147175548_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=syPeiH8fPkkQ7kNvwFTX80W&_nc_oc=AdpeaJSr0rGcv4XUIpSFUTC515oYexvoRXpx12CAjRyRAfHAov5u4538DtzChZrRES4&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AIZKd-4EAAAA&_nc_gid=7WaoSRKlQGxXtWDjcMSv7g&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXea21YaX7W7QmcMrP7EHbaKA_BSskXo0015YmafDai0g&oe=6B262A84",
+            "name": "Prisma LT Automático 2019",
+            "description": "R$ 62.900 · financia 100%",
+            "call_to_action": {
+              "type": "WHATSAPP_MESSAGE",
+              "value": {
+                "app_destination": "WHATSAPP",
+                "link": "https://api.whatsapp.com/send"
+              }
+            }
+          },
+          {
+            "link": "https://api.whatsapp.com/send",
+            "picture": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/958182185_18119869571324155_6495666819192035593_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=VB9TL8N7XMEQ7kNvwEYvsZ1&_nc_oc=AdolAROC4q_STNcQT-LtCqMPH_s7JcBeXYL6tbOeIxlbEv4wNTJkfg7XJj237TTE9KU&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AIZKd-4EAAAA&_nc_gid=7WaoSRKlQGxXtWDjcMSv7g&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXZZ4G6mP7hu2VBMUPpdPTzkIBUTkH7ao0ga95o9Wf03w&oe=6B265CB6",
+            "name": "Prisma LT Automático 2019",
+            "description": "R$ 62.900 · financia 100%",
+            "call_to_action": {
+              "type": "WHATSAPP_MESSAGE",
+              "value": {
+                "app_destination": "WHATSAPP",
+                "link": "https://api.whatsapp.com/send"
+              }
+            }
+          },
+          {
+            "link": "https://api.whatsapp.com/send",
+            "picture": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/958181993_18119869601324155_7761669224601298445_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=yDpJV6gzdvIQ7kNvwH8Hx83&_nc_oc=AdrSP7YSKKU2WUbBkQjGiam6A3-_QttcccCJlYodtrgy_TQ8dSAXtiIBnyLGHvpMcbk&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AIZKd-4EAAAA&_nc_gid=7WaoSRKlQGxXtWDjcMSv7g&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXNiTnnIdgS77Y_x2I09hjdR6EmQvMHIJh5pM2voHoDfw&oe=6B26317D",
+            "name": "Prisma LT Automático 2019",
+            "description": "R$ 62.900 · financia 100%",
+            "call_to_action": {
+              "type": "WHATSAPP_MESSAGE",
+              "value": {
+                "app_destination": "WHATSAPP",
+                "link": "https://api.whatsapp.com/send"
+              }
+            }
+          },
+          {
+            "link": "https://api.whatsapp.com/send",
+            "picture": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/961633587_18119869637324155_6687523849117381755_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=mAuDhBhcNsQQ7kNvwGyjim_&_nc_oc=AdpB2A0Cla3smJRUf2FpOi9bLLIRTAq13buwsF1BJPmL36EMtRY50zpJyNV-eEntT3k&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AIZKd-4EAAAA&_nc_gid=7WaoSRKlQGxXtWDjcMSv7g&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQW-YtkBu63GHcPyaU3CCmpB94eNdchEsO--kXcNsL5Kkg&oe=6B265128",
+            "name": "Prisma LT Automático 2019",
+            "description": "R$ 62.900 · financia 100%",
+            "call_to_action": {
+              "type": "WHATSAPP_MESSAGE",
+              "value": {
+                "app_destination": "WHATSAPP",
+                "link": "https://api.whatsapp.com/send"
+              }
+            }
+          },
+          {
+            "link": "https://api.whatsapp.com/send",
+            "picture": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/957944053_18119869661324155_3279253250940857970_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=h3kQckRlTm4Q7kNvwFicSSu&_nc_oc=Adov7VnYCV1FmFJckcXIXb6u7_SfJrgrYfZsyImIJ8dmS99AR5TSPlVPUD01osZS7YA&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AIZKd-4EAAAA&_nc_gid=7WaoSRKlQGxXtWDjcMSv7g&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUhKl0NRj8caTUfmE99S__E9XuPhzFkk8nZXLKXTshjGg&oe=6B262EA2",
+            "name": "Prisma LT Automático 2019",
+            "description": "R$ 62.900 · financia 100%",
+            "call_to_action": {
+              "type": "WHATSAPP_MESSAGE",
+              "value": {
+                "app_destination": "WHATSAPP",
+                "link": "https://api.whatsapp.com/send"
+              }
+            }
+          }
+        ],
+        "multi_share_optimized": false,
+        "multi_share_end_card": false,
+        "call_to_action": {
+          "type": "WHATSAPP_MESSAGE",
+          "value": {
+            "app_destination": "WHATSAPP",
+            "link": "https://api.whatsapp.com/send"
+          }
+        },
+        "page_welcome_message": "{\"type\": \"VISUAL_EDITOR\", \"version\": 2, \"landing_screen_type\": \"welcome_message\", \"media_type\": \"text\", \"text_format\": {\"customer_action_type\": \"autofill_message\", \"message\": {\"autofill_message\": {\"content\": \"Olá! Vi o anúncio do Prisma LT Automático 2019 de R$ 62.900 da Alfa Veículos e tenho interesse. Ainda está disponível?\"}, \"text\": \"Olá! Que bom que você se interessou pelo Prisma. Já vou te mandar fotos, vídeo e as condições.\"}}}"
       }
-    },
-    "page_welcome_message": "{\"type\": \"VISUAL_EDITOR\", \"version\": 2, \"landing_screen_type\": \"welcome_message\", \"media_type\": \"text\", \"text_format\": {\"customer_action_type\": \"autofill_message\", \"message\": {\"autofill_message\": {\"content\": \"Olá! Vi o anúncio do Prisma LT Automático 2019 de R$ 62.900 da Alfa Veículos e tenho interesse. Ainda está disponível?\"}, \"text\": \"Olá! Que bom que você se interessou pelo Prisma. Já vou te mandar fotos, vídeo e as condições.\"}}}"
+    }
   },
   "anuncio": {
-    "name": "Chevrolet Prisma LT 1.4 Automático 2019 - WhatsApp (mensagem pronta)"
+    "name": "Prisma LT Aut. 2019 - WhatsApp (mensagem pronta)"
   }
 }
