@@ -1,11 +1,11 @@
 {
-  "id": "alfa-1212-10h",
+  "id": "alfa-1412-fds",
   "chamadas": [
     {
       "nome": "T-Cross",
       "caminho": "120251293936350207/insights",
       "params": {
-        "time_range": "{\"since\": \"2026-12-10\", \"until\": \"2026-12-12\"}",
+        "time_range": "{\"since\": \"2026-12-11\", \"until\": \"2026-12-14\"}",
         "time_increment": 1,
         "fields": "spend,actions"
       }
@@ -14,7 +14,7 @@
       "nome": "Gol Trend",
       "caminho": "120251265511120207/insights",
       "params": {
-        "time_range": "{\"since\": \"2026-12-10\", \"until\": \"2026-12-12\"}",
+        "time_range": "{\"since\": \"2026-12-11\", \"until\": \"2026-12-14\"}",
         "time_increment": 1,
         "fields": "spend,actions"
       }
@@ -23,7 +23,7 @@
       "nome": "Cruze",
       "caminho": "120251342258170207/insights",
       "params": {
-        "time_range": "{\"since\": \"2026-12-10\", \"until\": \"2026-12-12\"}",
+        "time_range": "{\"since\": \"2026-12-11\", \"until\": \"2026-12-14\"}",
         "time_increment": 1,
         "fields": "spend,actions"
       }
@@ -32,7 +32,7 @@
       "nome": "HB20s",
       "caminho": "120251342545250207/insights",
       "params": {
-        "time_range": "{\"since\": \"2026-12-10\", \"until\": \"2026-12-12\"}",
+        "time_range": "{\"since\": \"2026-12-11\", \"until\": \"2026-12-14\"}",
         "time_increment": 1,
         "fields": "spend,actions"
       }
@@ -41,7 +41,7 @@
       "nome": "Classic",
       "caminho": "120251389734590207/insights",
       "params": {
-        "time_range": "{\"since\": \"2026-12-10\", \"until\": \"2026-12-12\"}",
+        "time_range": "{\"since\": \"2026-12-11\", \"until\": \"2026-12-14\"}",
         "time_increment": 1,
         "fields": "spend,actions"
       }
@@ -50,7 +50,7 @@
       "nome": "Cobalt",
       "caminho": "120251389748790207/insights",
       "params": {
-        "time_range": "{\"since\": \"2026-12-10\", \"until\": \"2026-12-12\"}",
+        "time_range": "{\"since\": \"2026-12-11\", \"until\": \"2026-12-14\"}",
         "time_increment": 1,
         "fields": "spend,actions"
       }
@@ -108,8 +108,8 @@
       "caminho": "act_2492793277580773/ads",
       "params": {
         "fields": "name,effective_status",
-        "effective_status": "[\"ACTIVE\", \"IN_PROCESS\", \"DISAPPROVED\", \"PENDING_REVIEW\"]",
-        "limit": 10
+        "effective_status": "[\"ACTIVE\", \"IN_PROCESS\", \"DISAPPROVED\", \"PENDING_REVIEW\", \"WITH_ISSUES\"]",
+        "limit": 12
       }
     },
     {
