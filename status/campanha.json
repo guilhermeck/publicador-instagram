@@ -1,9 +1,24 @@
 {
-  "id": "cobalt-ativar-1212",
-  "acao": "ativar",
-  "ids": [
-    "120251389748790207",
-    "120251389748870207",
-    "120251389752960207"
-  ]
+  "id": "prisma-criar",
+  "acao": "completar",
+  "conta": "act_2492793277580773",
+  "campanha_id": "120251265511120207",
+  "conjunto_id": "120251265511210207",
+  "criativo": {
+    "name": "Chevrolet Prisma LT 1.4 Automático 2019 - WhatsApp (mensagem pronta)",
+    "object_id": "114024880297153",
+    "instagram_user_id": "17841439724629419",
+    "source_instagram_media_id": "18113438947935816",
+    "call_to_action": {
+      "type": "WHATSAPP_MESSAGE",
+      "value": {
+        "app_destination": "WHATSAPP",
+        "link": "https://api.whatsapp.com/send"
+      }
+    },
+    "page_welcome_message": "{\"type\": \"VISUAL_EDITOR\", \"version\": 2, \"landing_screen_type\": \"welcome_message\", \"media_type\": \"text\", \"text_format\": {\"customer_action_type\": \"autofill_message\", \"message\": {\"autofill_message\": {\"content\": \"Olá! Vi o anúncio do Prisma LT Automático 2019 de R$ 62.900 da Alfa Veículos e tenho interesse. Ainda está disponível?\"}, \"text\": \"Olá! Que bom que você se interessou pelo Prisma. Já vou te mandar fotos, vídeo e as condições.\"}}}"
+  },
+  "anuncio": {
+    "name": "Chevrolet Prisma LT 1.4 Automático 2019 - WhatsApp (mensagem pronta)"
+  }
 }
