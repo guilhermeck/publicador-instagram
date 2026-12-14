@@ -1,11 +1,18 @@
 {
-  "id": "prisma-fotos",
+  "id": "prisma-conf",
   "chamadas": [
     {
-      "nome": "m",
-      "caminho": "18113438947935816",
+      "nome": "a",
+      "caminho": "120251265511210207/ads",
       "params": {
-        "fields": "caption,children{id,media_type,media_url}"
+        "fields": "name,effective_status"
+      }
+    },
+    {
+      "nome": "p",
+      "caminho": "120251414942800207",
+      "params": {
+        "fields": "preview_shareable_link"
       }
     }
   ]
