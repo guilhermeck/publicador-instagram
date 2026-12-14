@@ -1,7 +1,8 @@
 {
-  "id": "prisma-ativar",
-  "acao": "ativar",
-  "ids": [
-    "120251414942800207"
-  ]
+  "id": "gol-pausa-1412",
+  "acao": "atualizar",
+  "objeto": "120251364557390207",
+  "campos": {
+    "status": "PAUSED"
+  }
 }
