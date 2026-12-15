@@ -1,18 +1,19 @@
 {
-  "id": "prisma-conf",
+  "id": "jcw-bio",
   "chamadas": [
     {
-      "nome": "a",
-      "caminho": "120251265511210207/ads",
+      "nome": "p",
+      "caminho": "17841403494709607",
       "params": {
-        "fields": "name,effective_status"
+        "fields": "username,name,biography,website"
       }
     },
     {
-      "nome": "p",
-      "caminho": "120251414942800207",
+      "nome": "m",
+      "caminho": "17841403494709607/media",
       "params": {
-        "fields": "preview_shareable_link"
+        "fields": "caption,timestamp",
+        "limit": 25
       }
     }
   ]
