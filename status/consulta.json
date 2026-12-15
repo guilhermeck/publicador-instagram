@@ -1,19 +1,20 @@
 {
-  "id": "jcw-bio",
+  "id": "jcw-horarios",
   "chamadas": [
     {
-      "nome": "p",
-      "caminho": "17841403494709607",
+      "nome": "of",
+      "caminho": "17841403494709607/insights",
       "params": {
-        "fields": "username,name,biography,website"
+        "metric": "online_followers",
+        "period": "lifetime"
       }
     },
     {
       "nome": "m",
       "caminho": "17841403494709607/media",
       "params": {
-        "fields": "caption,timestamp",
-        "limit": 25
+        "fields": "timestamp,media_type,like_count,comments_count,insights.metric(reach)",
+        "limit": 30
       }
     }
   ]
