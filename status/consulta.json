@@ -1,20 +1,19 @@
 {
-  "id": "jcw-horarios",
+  "id": "leste-carrossel-link",
   "chamadas": [
     {
-      "nome": "of",
-      "caminho": "17841403494709607/insights",
+      "nome": "m",
+      "caminho": "17906973225376640",
       "params": {
-        "metric": "online_followers",
-        "period": "lifetime"
+        "fields": "permalink,media_type,children{id}"
       }
     },
     {
-      "nome": "m",
-      "caminho": "17841403494709607/media",
+      "nome": "ult",
+      "caminho": "17841415663336481/media",
       "params": {
-        "fields": "timestamp,media_type,like_count,comments_count,insights.metric(reach)",
-        "limit": 30
+        "fields": "id,timestamp",
+        "limit": 3
       }
     }
   ]
