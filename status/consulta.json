@@ -1,19 +1,19 @@
 {
-  "id": "leste-carrossel-link",
+  "id": "alfa-hb20-1712",
   "chamadas": [
     {
-      "nome": "m",
-      "caminho": "17906973225376640",
+      "nome": "c",
+      "caminho": "act_2492793277580773/campaigns",
       "params": {
-        "fields": "permalink,media_type,children{id}"
+        "fields": "id,name,effective_status,stop_time,lifetime_budget,insights.date_preset(maximum){spend,actions}",
+        "limit": 50
       }
     },
     {
-      "nome": "ult",
-      "caminho": "17841415663336481/media",
+      "nome": "h",
+      "caminho": "120251342545250207",
       "params": {
-        "fields": "id,timestamp",
-        "limit": 3
+        "fields": "name,effective_status,stop_time,lifetime_budget,budget_remaining,ads{name,effective_status},insights.date_preset(today){spend,actions}"
       }
     }
   ]
