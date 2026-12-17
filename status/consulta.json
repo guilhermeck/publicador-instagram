@@ -1,19 +1,11 @@
 {
-  "id": "cruze-1712b",
+  "id": "cruze-conf-1712",
   "chamadas": [
     {
       "nome": "c",
       "caminho": "120251342258170207",
       "params": {
-        "fields": "name,effective_status,stop_time,ads{name,effective_status},insights.date_preset(maximum){spend,actions}"
-      }
-    },
-    {
-      "nome": "h",
-      "caminho": "120251342258170207/insights",
-      "params": {
-        "date_preset": "today",
-        "fields": "spend,actions"
+        "fields": "effective_status,insights.date_preset(maximum){spend}"
       }
     }
   ]
