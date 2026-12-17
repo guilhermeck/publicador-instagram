@@ -1,9 +1,8 @@
 {
-  "id": "repasse-ativar-1712",
-  "acao": "ativar",
-  "ids": [
-    "120251464303750207",
-    "120251464303860207",
-    "120251464307570207"
-  ]
+  "id": "cruze-pausar-1712",
+  "acao": "atualizar",
+  "objeto": "120251342258170207",
+  "campos": {
+    "status": "PAUSED"
+  }
 }
