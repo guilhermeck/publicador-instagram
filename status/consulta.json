@@ -1,11 +1,12 @@
 {
-  "id": "hb20-conf-1712",
+  "id": "alfa-reel-1712",
   "chamadas": [
     {
-      "nome": "h",
-      "caminho": "120251342545250207",
+      "nome": "m",
+      "caminho": "17841439724629419/media",
       "params": {
-        "fields": "effective_status,insights.date_preset(maximum){spend}"
+        "fields": "id,shortcode,permalink,media_type,timestamp,caption",
+        "limit": 8
       }
     }
   ]
