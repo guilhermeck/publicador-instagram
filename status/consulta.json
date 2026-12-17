@@ -1,12 +1,18 @@
 {
-  "id": "alfa-reel-1712",
+  "id": "repasse-conf-1712",
   "chamadas": [
     {
-      "nome": "m",
-      "caminho": "17841439724629419/media",
+      "nome": "c",
+      "caminho": "120251464303750207",
       "params": {
-        "fields": "id,shortcode,permalink,media_type,timestamp,caption",
-        "limit": 8
+        "fields": "effective_status"
+      }
+    },
+    {
+      "nome": "a",
+      "caminho": "120251464307570207",
+      "params": {
+        "fields": "effective_status,ad_review_feedback"
       }
     }
   ]
