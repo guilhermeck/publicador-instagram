@@ -1,18 +1,19 @@
 {
-  "id": "repasse-conf-1712",
+  "id": "cruze-1712b",
   "chamadas": [
     {
       "nome": "c",
-      "caminho": "120251464303750207",
+      "caminho": "120251342258170207",
       "params": {
-        "fields": "effective_status"
+        "fields": "name,effective_status,stop_time,ads{name,effective_status},insights.date_preset(maximum){spend,actions}"
       }
     },
     {
-      "nome": "a",
-      "caminho": "120251464307570207",
+      "nome": "h",
+      "caminho": "120251342258170207/insights",
       "params": {
-        "fields": "effective_status,ad_review_feedback"
+        "date_preset": "today",
+        "fields": "spend,actions"
       }
     }
   ]
