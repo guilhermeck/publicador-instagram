@@ -1,5 +1,5 @@
 {
-  "id": "barbosa-s5-1912d",
+  "id": "barbosa-s5-1912e",
   "acao": "criar",
   "conta": "act_24604313859170722",
   "campanha_id": "120257838114070011",
@@ -142,6 +142,8 @@
       },
       "user_age_unknown": true
     },
+    "dsa_beneficiary": "GILMAR VIEIRA BARBOSA",
+    "dsa_payor": "GILMAR VIEIRA BARBOSA",
     "name": "Semana 5 (21-24/12) - WhatsApp",
     "lifetime_budget": 6250,
     "start_time": "2026-12-21T07:00:00-0300",
