@@ -1,12 +1,11 @@
 {
-  "id": "barbosa-s4-renova-1912",
+  "id": "barbosa-s4-renova-1912b",
   "acao": "atualizar",
   "objeto": "120257838134100011",
   "campos": {
-    "name": "Semana 5 (21-24/12) - WhatsApp (renovado)",
-    "start_time": "2026-12-21T07:00:00-0300",
-    "end_time": "2026-12-24T19:00:00-0300",
-    "lifetime_budget": 9622
+    "name": "Renovação 4 semanas (até 16/01) - WhatsApp - R$250",
+    "end_time": "2027-01-16T19:00:00-0300",
+    "lifetime_budget": 28372
   },
   "conferir": "name,effective_status,start_time,end_time,lifetime_budget"
 }
