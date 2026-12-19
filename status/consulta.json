@@ -1,11 +1,11 @@
 {
-  "id": "barbosa-saldo-1912c",
+  "id": "barbosa-s4chk-1912",
   "chamadas": [
     {
       "nome": "s",
-      "caminho": "act_24604313859170722",
+      "caminho": "120257838134100011",
       "params": {
-        "fields": "funding_source_details{display_string},amount_spent,spend_cap,balance"
+        "fields": "name,effective_status,end_time,lifetime_budget,dsa_beneficiary,dsa_payor"
       }
     },
     {
