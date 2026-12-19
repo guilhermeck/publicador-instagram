@@ -1,18 +1,25 @@
 {
-  "id": "barbosa-rri-1912",
+  "id": "barbosa-s4pos-1912",
   "chamadas": [
     {
       "nome": "s",
       "caminho": "120257838134100011",
       "params": {
-        "fields": "regional_regulation_identities,regional_regulated_categories"
+        "fields": "name,effective_status,end_time,lifetime_budget,budget_remaining,dsa_beneficiary,dsa_payor,regional_regulation_identities,regional_regulated_categories"
       }
     },
     {
-      "nome": "p",
-      "caminho": "695345473656189",
+      "nome": "a",
+      "caminho": "120257838134100011/ads",
       "params": {
-        "fields": "name,verification_status"
+        "fields": "name,effective_status"
+      }
+    },
+    {
+      "nome": "c",
+      "caminho": "120257838114070011",
+      "params": {
+        "fields": "effective_status,stop_time"
       }
     }
   ]
