@@ -1,21 +1,39 @@
 {
-  "id": "barbosa-1912d",
+  "id": "barbosa-cfg-1912",
   "chamadas": [
     {
-      "nome": "d",
-      "caminho": "act_24604313859170722/insights",
+      "nome": "set",
+      "caminho": "120257838134100011",
       "params": {
-        "time_range": "{\"since\": \"2026-12-15\", \"until\": \"2026-12-19\"}",
-        "time_increment": "1",
-        "fields": "spend,reach,actions"
+        "fields": "name,billing_event,optimization_goal,destination_type,bid_strategy,promoted_object,targeting,attribution_spec,start_time,end_time,lifetime_budget"
       }
     },
     {
-      "nome": "f",
-      "caminho": "act_24604313859170722/activities",
+      "nome": "ads",
+      "caminho": "120257838134100011/ads",
       "params": {
-        "fields": "event_type,event_time,extra_data",
-        "limit": "10"
+        "fields": "name,effective_status,creative{name,object_story_spec,source_instagram_media_id,call_to_action_type,asset_feed_spec}"
+      }
+    },
+    {
+      "nome": "camp",
+      "caminho": "120257838114070011",
+      "params": {
+        "fields": "name,objective,effective_status,buying_type"
+      }
+    },
+    {
+      "nome": "saldo",
+      "caminho": "act_24604313859170722",
+      "params": {
+        "fields": "funding_source_details{display_string},amount_spent,spend_cap,balance"
+      }
+    },
+    {
+      "nome": "m",
+      "caminho": "18100065563670634",
+      "params": {
+        "fields": "caption,permalink,timestamp,media_type"
       }
     }
   ]
