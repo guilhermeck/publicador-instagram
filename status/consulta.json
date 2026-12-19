@@ -1,17 +1,19 @@
 {
-  "id": "barbosa-s4chk-1912",
+  "id": "barbosa-rri-1912",
   "chamadas": [
     {
       "nome": "s",
       "caminho": "120257838134100011",
       "params": {
-        "fields": "name,effective_status,end_time,lifetime_budget,dsa_beneficiary,dsa_payor"
+        "fields": "regional_regulation_identities,regional_regulated_categories"
       }
     },
     {
-      "nome": "r",
-      "caminho": "act_24604313859170722/dsa_recommendations",
-      "params": {}
+      "nome": "p",
+      "caminho": "695345473656189",
+      "params": {
+        "fields": "name,verification_status"
+      }
     }
   ]
 }
