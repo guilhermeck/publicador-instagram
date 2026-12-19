@@ -1,11 +1,31 @@
 {
-  "id": "cruze-conf-1712",
+  "id": "alfa-res-1912",
   "chamadas": [
     {
-      "nome": "c",
-      "caminho": "120251342258170207",
+      "nome": "max",
+      "caminho": "",
       "params": {
-        "fields": "effective_status,insights.date_preset(maximum){spend}"
+        "ids": "120251464303750207,120251265511120207,120251389734590207,120251389748790207,120251342545250207,120251342258170207",
+        "fields": "name,effective_status,stop_time,insights.date_preset(maximum){spend,actions}"
+      }
+    },
+    {
+      "nome": "d",
+      "caminho": "act_2492793277580773/insights",
+      "params": {
+        "level": "campaign",
+        "time_range": "{\"since\": \"2026-12-15\", \"until\": \"2026-12-19\"}",
+        "time_increment": 1,
+        "fields": "campaign_id,campaign_name,spend,actions",
+        "filtering": "[{\"field\": \"campaign.id\", \"operator\": \"IN\", \"value\": [\"120251464303750207\", \"120251265511120207\", \"120251389734590207\", \"120251389748790207\", \"120251342545250207\", \"120251342258170207\"]}]",
+        "limit": 200
+      }
+    },
+    {
+      "nome": "acc",
+      "caminho": "act_2492793277580773",
+      "params": {
+        "fields": "balance,amount_spent,spend_cap,funding_source_details,currency"
       }
     }
   ]
