@@ -1,46 +1,21 @@
 {
-  "id": "barbosa-1912",
+  "id": "barbosa-1912d",
   "chamadas": [
     {
-      "nome": "sets",
+      "nome": "d",
       "caminho": "act_24604313859170722/insights",
       "params": {
-        "level": "adset",
-        "date_preset": "maximum",
-        "fields": "campaign_name,adset_name,adset_id,spend,reach,impressions,actions",
-        "limit": "30"
+        "time_range": "{\"since\": \"2026-12-15\", \"until\": \"2026-12-19\"}",
+        "time_increment": "1",
+        "fields": "spend,reach,actions"
       }
     },
     {
-      "nome": "dez",
-      "caminho": "act_24604313859170722/insights",
+      "nome": "f",
+      "caminho": "act_24604313859170722/activities",
       "params": {
-        "time_range": "{\"since\": \"2026-12-01\", \"until\": \"2026-12-19\"}",
-        "level": "adset",
-        "fields": "adset_name,spend,reach,impressions,actions",
-        "limit": "30"
-      }
-    },
-    {
-      "nome": "s5",
-      "caminho": "act_24604313859170722/adsets",
-      "params": {
-        "fields": "name,effective_status,start_time,end_time,lifetime_budget",
-        "limit": "30"
-      }
-    },
-    {
-      "nome": "ig",
-      "caminho": "17841474935700646",
-      "params": {
-        "fields": "followers_count,media_count"
-      }
-    },
-    {
-      "nome": "saldo",
-      "caminho": "act_24604313859170722",
-      "params": {
-        "fields": "funding_source_details{display_string},amount_spent,spend_cap,balance"
+        "fields": "event_type,event_time,extra_data",
+        "limit": "10"
       }
     }
   ]
