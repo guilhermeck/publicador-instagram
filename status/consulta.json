@@ -1,46 +1,46 @@
 {
-  "id": "alfa-res-1912b",
+  "id": "barbosa-1912",
   "chamadas": [
     {
-      "nome": "120251464303750207",
-      "caminho": "120251464303750207",
+      "nome": "sets",
+      "caminho": "act_24604313859170722/insights",
       "params": {
-        "fields": "name,effective_status,stop_time,insights.date_preset(maximum){spend,actions}"
+        "level": "adset",
+        "date_preset": "maximum",
+        "fields": "campaign_name,adset_name,adset_id,spend,reach,impressions,actions",
+        "limit": "30"
       }
     },
     {
-      "nome": "120251265511120207",
-      "caminho": "120251265511120207",
+      "nome": "dez",
+      "caminho": "act_24604313859170722/insights",
       "params": {
-        "fields": "name,effective_status,stop_time,insights.date_preset(maximum){spend,actions}"
+        "time_range": "{\"since\": \"2026-12-01\", \"until\": \"2026-12-19\"}",
+        "level": "adset",
+        "fields": "adset_name,spend,reach,impressions,actions",
+        "limit": "30"
       }
     },
     {
-      "nome": "120251389734590207",
-      "caminho": "120251389734590207",
+      "nome": "s5",
+      "caminho": "act_24604313859170722/adsets",
       "params": {
-        "fields": "name,effective_status,stop_time,insights.date_preset(maximum){spend,actions}"
+        "fields": "name,effective_status,start_time,end_time,lifetime_budget",
+        "limit": "30"
       }
     },
     {
-      "nome": "120251389748790207",
-      "caminho": "120251389748790207",
+      "nome": "ig",
+      "caminho": "17841474935700646",
       "params": {
-        "fields": "name,effective_status,stop_time,insights.date_preset(maximum){spend,actions}"
+        "fields": "followers_count,media_count"
       }
     },
     {
-      "nome": "120251342545250207",
-      "caminho": "120251342545250207",
+      "nome": "saldo",
+      "caminho": "act_24604313859170722",
       "params": {
-        "fields": "name,effective_status,stop_time,insights.date_preset(maximum){spend,actions}"
-      }
-    },
-    {
-      "nome": "120251342258170207",
-      "caminho": "120251342258170207",
-      "params": {
-        "fields": "name,effective_status,stop_time,insights.date_preset(maximum){spend,actions}"
+        "fields": "funding_source_details{display_string},amount_spent,spend_cap,balance"
       }
     }
   ]
