@@ -1,25 +1,39 @@
 {
-  "id": "barbosa-s4pos-1912",
+  "id": "alfa-2312",
   "chamadas": [
     {
-      "nome": "s",
-      "caminho": "120257838134100011",
-      "params": {
-        "fields": "name,effective_status,end_time,lifetime_budget,budget_remaining,dsa_beneficiary,dsa_payor,regional_regulation_identities,regional_regulated_categories"
-      }
-    },
-    {
-      "nome": "a",
-      "caminho": "120257838134100011/ads",
-      "params": {
-        "fields": "name,effective_status"
-      }
-    },
-    {
       "nome": "c",
-      "caminho": "120257838114070011",
+      "caminho": "act_2492793277580773/campaigns",
       "params": {
-        "fields": "effective_status,stop_time"
+        "fields": "name,effective_status,stop_time,lifetime_budget,insights.date_preset(maximum){spend,actions}",
+        "limit": "50",
+        "effective_status": "[\"ACTIVE\", \"PAUSED\", \"ADSET_PAUSED\", \"CAMPAIGN_PAUSED\", \"IN_PROCESS\", \"WITH_ISSUES\"]"
+      }
+    },
+    {
+      "nome": "s",
+      "caminho": "act_2492793277580773/adsets",
+      "params": {
+        "fields": "name,campaign_id,effective_status,end_time,lifetime_budget,budget_remaining",
+        "limit": "50"
+      }
+    },
+    {
+      "nome": "d",
+      "caminho": "act_2492793277580773/insights",
+      "params": {
+        "level": "campaign",
+        "time_range": "{\"since\": \"2026-12-19\", \"until\": \"2026-12-23\"}",
+        "time_increment": "1",
+        "fields": "campaign_name,spend,actions",
+        "limit": "200"
+      }
+    },
+    {
+      "nome": "acc",
+      "caminho": "act_2492793277580773",
+      "params": {
+        "fields": "balance,amount_spent,spend_cap,funding_source_details,account_status,disable_reason"
       }
     }
   ]
